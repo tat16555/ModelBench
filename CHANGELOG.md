@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+Update Vitest to 4.1.12 and remove the old tinypool dependency. Restrict local host and browser write origins, reject remote plaintext OpenAI key transport, and keep echoed keys and non-finite provider metadata out of new results. Use Node 22 LTS for development.
+
 ## 0.1.1
 
 Reject malformed provider output, separate grading failures and expose attempt, evaluation and total times. Add nearest-rank percentiles, partial-run warnings and CSV status.

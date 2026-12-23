@@ -3,13 +3,14 @@ import csv
 import io
 import json
 import logging
+import os
 import uuid
 from contextlib import aclosing, asynccontextmanager
 from datetime import UTC, datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from fastapi import FastAPI, HTTPException, Response
+from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import insert, select, update
 
@@ -34,7 +35,21 @@ async def lifespan(app: FastAPI):
     await asyncio.gather(*tasks, return_exceptions=True)
 
 
-app = FastAPI(title="ModelBench", version="0.1.1", lifespan=lifespan)
+app = FastAPI(title="ModelBench", version="0.1.2", lifespan=lifespan)
+
+
+@app.middleware("http")
+async def local_requests(request: Request, call_next):
+    if request.url.hostname not in {"localhost", "127.0.0.1", "::1"}:
+        return Response("Local hosts only", status_code=400)
+    origin = request.headers.get("origin")
+    if (
+        request.method == "POST"
+        and origin
+        and origin != f"{request.url.scheme}://{request.url.netloc}"
+    ):
+        return Response("Cross-origin write rejected", status_code=403)
+    return await call_next(request)
 
 
 @app.get("/api/datasets")
@@ -87,7 +102,21 @@ async def start(job: Job) -> dict:
             if m.model not in ("echo", "extract"):
                 raise HTTPException(422, "Choose echo or extract")
             continue
-        parsed = urlsplit(url)
+        try:
+            parsed = urlsplit(url)
+            _ = parsed.port
+        except ValueError as exc:
+            raise HTTPException(422, "Invalid provider URL") from exc
+        key_value = os.getenv("OPENAI_API_KEY")
+        if key_value and key_value in url:
+            raise HTTPException(422, "Remove API keys from provider URLs")
+        if (
+            m.provider == "openai"
+            and key_value
+            and parsed.scheme == "http"
+            and parsed.hostname not in {"localhost", "127.0.0.1", "::1"}
+        ):
+            raise HTTPException(422, "Use HTTPS for remote API keys")
         if (
             parsed.scheme not in ("http", "https")
             or not parsed.hostname

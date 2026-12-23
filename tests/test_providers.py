@@ -122,3 +122,19 @@ def test_grading_failure(monkeypatch):
         and r["text"] == "ok"
         and "sensitive" not in str(r)
     )
+
+
+def test_echoed_key_not_recorded(monkeypatch):
+    monkeypatch.setenv("OPENAI_API_KEY", "synthetic-canary")
+    r = completion(
+        {
+            "choices": [{"message": {"content": "ok"}}],
+            "metadata": {"token": "synthetic-canary"},
+        }
+    )
+    assert r["error"] == "InvalidProviderResponse" and "synthetic-canary" not in str(r)
+
+
+def test_nonfinite_metadata():
+    r = completion('{"choices":[{"message":{"content":"ok"}}],"metadata":1e999}')
+    assert r["error"] == "InvalidProviderResponse"

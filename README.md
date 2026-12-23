@@ -1,6 +1,6 @@
 # ModelBench
 
-**[v0.1.1](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
+**[v0.1.2](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
 
 A local bilingual LLM evaluation workbench. Compare multiple model configurations against a single immutable dataset, inspect individual answers and export results. The default comparison runs offline after setup.
 
@@ -10,7 +10,7 @@ A local bilingual LLM evaluation workbench. Compare multiple model configuration
 
 With Docker Desktop running, execute `docker compose up --build` and visit [ModelBench](http://127.0.0.1:8000). The first build downloads application dependencies and base images. SQLite lives in the Compose volume. Stop with `docker compose down`.
 
-Alternatively use Python 3.12 and Node 22+ in PowerShell from the repository root.
+Alternatively use Python 3.12 and Node 22 LTS in PowerShell from the repository root.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -50,7 +50,7 @@ For a native backend set environment variables before starting Uvicorn. Choose t
 | ollama | OLLAMA_BASE_URL defaults to http://localhost:11434 | /api/chat, optional NDJSON |
 | openai | OPENAI_BASE_URL including the API prefix such as /v1, optional OPENAI_API_KEY | /chat/completions, optional SSE |
 
-Use a trusted HTTPS endpoint for remote calls. Keep credentials out of URLs, files and browser fields. The same backend OpenAI key is sent to the configured compatible endpoint. A real run sends prompts and can incur charges. API clients bypass the UI confirmation. Never expose this unauthenticated service publicly.
+Use a trusted HTTPS endpoint for remote calls. Keep credentials out of URLs, files and browser fields. The same backend OpenAI key is sent to the configured compatible endpoint. A real run sends prompts and can incur charges. API clients bypass the UI confirmation. The local server accepts localhost, 127.0.0.1 or ::1 and checks browser Origin on POST. Use HTTPS when sending keys outside loopback. The adapter rejects responses containing the literal configured OpenAI key. This does not sanitize other private data. Never expose this unauthenticated service publicly.
 
 ## Architecture and interview notes
 
@@ -95,7 +95,7 @@ docker compose config -q
 
 The browser script uses installed Edge by default, or Chrome with CHANNEL=chrome. It starts a temporary server on port 8793, leaves an ignored e2e database and refreshes the screenshots.
 
-Local Windows verification with Python 3.12 and Node 23.3.0 passed 15 pytest cases, 5 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The v0.1.0 GitHub Actions build validated the Docker image build. Container startup and live inference remain unverified.
+Local Windows verification with Python 3.12 and Node 22.24.0 passed 18 pytest cases, 5 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The v0.1.0 GitHub Actions build validated the Docker image build. Container startup and live inference remain unverified.
 
 | Local mock | Recorded | Passed | Request errors |
 |---|---:|---:|---:|

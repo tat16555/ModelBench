@@ -100,10 +100,20 @@ async def generate(
             if part and m.stream and first is None:
                 first = (time.perf_counter() - start) * 1000
             pieces.append(part)
-    if not "".join(pieces).strip() or (m.stream and not done):
+    text = "".join(pieces)
+    # Reject echoed credentials before raw frames can reach persistence or exports.
+    key = os.getenv("OPENAI_API_KEY") if not ollama else None
+    payload = json.dumps(raw, allow_nan=False, ensure_ascii=False)
+    if key and (
+        key in text
+        or key in payload
+        or json.dumps(key, ensure_ascii=False)[1:-1] in payload
+    ):
+        raise InvalidProviderResponse
+    if not text.strip() or (m.stream and not done):
         raise InvalidProviderResponse
     return Answer(
-        text="".join(pieces),
+        text=text,
         raw=raw,
         ttft_ms=first,
         input_tokens=usage.get("prompt_eval_count" if ollama else "prompt_tokens"),
