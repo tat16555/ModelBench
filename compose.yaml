@@ -1,0 +1,11 @@
+services:
+  modelbench:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      DATABASE_URL: sqlite:////data/bench.db
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      - data:/data
+volumes:
+  data:

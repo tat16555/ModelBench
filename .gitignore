@@ -1,0 +1,17 @@
+probe.tmp
+.env*
+.venv/
+.cache/
+node_modules/
+dist/
+__pycache__/
+*.db*
+.pytest_cache/
+*.log
+.ruff_cache/
+*.pem
+*.p12
+*.key
+*.sqlite*
+credentials*.json
+secrets*.json

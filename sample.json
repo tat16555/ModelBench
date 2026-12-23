@@ -1,0 +1,155 @@
+{
+  "name": "Bilingual · Copy & JSON",
+  "cases": [
+    {
+      "prompt": "ฟ้า-0",
+      "metric": "exact",
+      "expected": "ฟ้า-0"
+    },
+    {
+      "prompt": "Repeat exactly: blue-1",
+      "metric": "exact",
+      "expected": "blue-1"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-2",
+      "metric": "contains",
+      "expected": "ฟ้า-2"
+    },
+    {
+      "prompt": "Repeat exactly: blue-3",
+      "metric": "contains",
+      "expected": "blue-3"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: {\"id\":4}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":4}}}"
+    },
+    {
+      "prompt": "{\"id\":5}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":5}}}"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-6",
+      "metric": "exact",
+      "expected": "ฟ้า-6"
+    },
+    {
+      "prompt": "Repeat exactly: blue-7",
+      "metric": "exact",
+      "expected": "blue-7"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-8",
+      "metric": "contains",
+      "expected": "ฟ้า-8"
+    },
+    {
+      "prompt": "Repeat exactly: blue-9",
+      "metric": "contains",
+      "expected": "blue-9"
+    },
+    {
+      "prompt": "{\"id\":10}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":10}}}"
+    },
+    {
+      "prompt": "Repeat exactly: {\"id\":11}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":11}}}"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-12",
+      "metric": "exact",
+      "expected": "ฟ้า-12"
+    },
+    {
+      "prompt": "Repeat exactly: blue-13",
+      "metric": "exact",
+      "expected": "blue-13"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-14",
+      "metric": "contains",
+      "expected": "ฟ้า-14"
+    },
+    {
+      "prompt": "blue-15",
+      "metric": "contains",
+      "expected": "blue-15"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: {\"id\":16}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":16}}}"
+    },
+    {
+      "prompt": "Repeat exactly: {\"id\":17}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":17}}}"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-18",
+      "metric": "exact",
+      "expected": "ฟ้า-18"
+    },
+    {
+      "prompt": "Repeat exactly: blue-19",
+      "metric": "exact",
+      "expected": "blue-19"
+    },
+    {
+      "prompt": "ฟ้า-20",
+      "metric": "contains",
+      "expected": "ฟ้า-20"
+    },
+    {
+      "prompt": "Repeat exactly: blue-21",
+      "metric": "contains",
+      "expected": "blue-21"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: {\"id\":22}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":22}}}"
+    },
+    {
+      "prompt": "Repeat exactly: {\"id\":23}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":23}}}"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-24",
+      "metric": "exact",
+      "expected": "ฟ้า-24"
+    },
+    {
+      "prompt": "blue-25",
+      "metric": "exact",
+      "expected": "blue-25"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: ฟ้า-26",
+      "metric": "contains",
+      "expected": "ฟ้า-26"
+    },
+    {
+      "prompt": "Repeat exactly: blue-27",
+      "metric": "contains",
+      "expected": "blue-27"
+    },
+    {
+      "prompt": "ตอบตามข้อความ: {\"id\":28}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":28}}}"
+    },
+    {
+      "prompt": "Repeat exactly: {\"id\":29}",
+      "metric": "schema",
+      "expected": "{\"type\":\"object\",\"required\":[\"id\"],\"properties\":{\"id\":{\"const\":29}}}"
+    }
+  ]
+}

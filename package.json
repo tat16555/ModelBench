@@ -1,0 +1,31 @@
+{
+  "name": "modelbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "e2e": "node e2e.mjs"
+  },
+  "dependencies": {
+    "@types/papaparse": "^5.5.3",
+    "papaparse": "^5.7.2",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10",
+    "playwright-core": "^1.52",
+    "postcss": "^8",
+    "prettier": "^3",
+    "tailwindcss": "^3",
+    "typescript": "^5",
+    "vite": "^6",
+    "vitest": "^3"
+  }
+}

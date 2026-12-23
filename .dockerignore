@@ -1,0 +1,13 @@
+*
+!bench/
+!migrations/
+!web/
+!requirements.txt
+!package*.json
+!index.html
+!tsconfig.json
+!postcss.config.cjs
+!vite.config.ts
+!alembic.ini
+!sample.json
+**/__pycache__

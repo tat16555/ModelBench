@@ -1,0 +1,8 @@
+fastapi>=0.115,<1
+uvicorn
+httpx
+sqlalchemy>=2,<3
+alembic
+jsonschema
+pytest
+ruff

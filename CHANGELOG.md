@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.0
+
+Initial public MVP with bilingual datasets, multi-model execution, deterministic grading, run history and CSV/JSON export. The browser workflow uses local mocks. Live inference remains unverified.
+
+## Release process
+
+Each release has a Git tag matching the package version. For a bug fix, use a patch increment. For a new feature, use a minor increment. Individual development commits remain visible in Git history.
+
+1. Review the diff, commit metadata, screenshots and staged files for private data. Run the checks in the README.
+2. Add a changelog entry and update the version link in README.md. Commit those changes.
+3. Run `npm version patch` or `npm version minor` from a clean main branch to commit the version and create the local tag.
+4. Verify the release with `git show HEAD` and `git describe --tags --exact-match`. Push main and its annotated tag together with `git push --atomic origin main --follow-tags`.
