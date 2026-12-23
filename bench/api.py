@@ -28,6 +28,7 @@ async def lifespan(app: FastAPI):
         update(s.runs).where(s.runs.c.status == "running").values(status="interrupted")
     )
     s.save(Dataset.model_validate_json(Path("sample.json").read_bytes()))
+    s.save(Dataset.model_validate_json(Path("bilingual100.json").read_bytes()))
     yield
     tasks = list(active.values())
     for task in tasks:
@@ -35,7 +36,7 @@ async def lifespan(app: FastAPI):
     await asyncio.gather(*tasks, return_exceptions=True)
 
 
-app = FastAPI(title="ModelBench", version="0.1.2", lifespan=lifespan)
+app = FastAPI(title="ModelBench", version="0.2.0", lifespan=lifespan)
 
 
 @app.middleware("http")
@@ -204,6 +205,8 @@ def export(key: str, kind: str) -> Response:
             "revision",
             "model_config",
             "run_status",
+            "category",
+            "language",
             "prompt",
             "metric",
             "expected",
@@ -216,6 +219,8 @@ def export(key: str, kind: str) -> Response:
             data["config"]["revision"],
             data["config"]["models"][row["model"]],
             data["status"],
+            case.category,
+            case.language,
             case.prompt,
             case.metric,
             case.expected,

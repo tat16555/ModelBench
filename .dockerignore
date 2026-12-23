@@ -10,4 +10,5 @@
 !vite.config.ts
 !alembic.ini
 !sample.json
+!bilingual100.json
 **/__pycache__

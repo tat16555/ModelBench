@@ -37,7 +37,13 @@ type Run = {
 type Detail = Run & {
   dataset: {
     name: string;
-    cases: { prompt: string; expected: string; metric: string }[];
+    cases: {
+      prompt: string;
+      expected: string;
+      metric: string;
+      category?: string | null;
+      language?: string | null;
+    }[];
   };
   results: Result[];
 };
@@ -128,6 +134,9 @@ function App() {
       name: i + 1 + " · " + m.model,
       ...summarize(run.results.filter((r) => r.model === i)),
     })) || [];
+  const categories = Array.from(
+    new Set(run?.dataset.cases.map((c) => c.category).filter(Boolean)),
+  );
   const running = run?.status === "running";
   return (
     <>
@@ -478,6 +487,49 @@ function App() {
                   </p>
                 </section>
                 <section>
+                  {categories.length > 0 && (
+                    <>
+                      <h2>Passes by category</h2>
+                      <table className="mb-4">
+                        <thead>
+                          <tr>
+                            <th>Category</th>
+                            {stats.map((s) => (
+                              <th key={s.name}>{s.name}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {categories.map((category) => (
+                            <tr key={category}>
+                              <td>{category}</td>
+                              {stats.map((s, i) => {
+                                const group = run.results.filter(
+                                  (r) =>
+                                    r.model === i &&
+                                    run.dataset.cases[r.case].category ===
+                                      category,
+                                );
+                                const score = summarize(group).score;
+                                return (
+                                  <td key={s.name}>
+                                    {score === null
+                                      ? "—"
+                                      : group.filter((r) => r.passed).length +
+                                        " / " +
+                                        group.length +
+                                        " (" +
+                                        score +
+                                        "%)"}
+                                  </td>
+                                );
+                              })}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </>
+                  )}
                   <h2>Case results</h2>
                   {run.dataset.cases.map((c, i) => (
                     <details key={i} className="border-t py-3">
@@ -485,7 +537,10 @@ function App() {
                         {i + 1}. {c.prompt}
                       </summary>
                       <p>
-                        {c.metric} · Expected {c.expected}
+                        {[c.category, c.language, c.metric]
+                          .filter(Boolean)
+                          .join(" · ")}{" "}
+                        · Expected {c.expected}
                       </p>
                       {run.results
                         .filter((r) => r.case === i)

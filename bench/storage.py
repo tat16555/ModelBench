@@ -43,7 +43,7 @@ results = Table(
 
 
 def save(data: Dataset) -> str:
-    payload = data.model_dump()
+    payload = data.model_dump(exclude_none=True)
     revision = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
     with db.begin() as conn:
         conn.execute(

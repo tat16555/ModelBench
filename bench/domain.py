@@ -11,6 +11,8 @@ class Record(BaseModel):
 
 
 class Case(Record):
+    category: str | None = Field(default=None, min_length=1, max_length=60)
+    language: Literal["th", "en"] | None = None
     prompt: str = Field(min_length=1, max_length=4000)
     metric: Literal["exact", "contains", "schema"] = "exact"
     expected: str = Field(min_length=1, max_length=4000)

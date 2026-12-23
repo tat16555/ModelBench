@@ -99,6 +99,19 @@ try {
   await page.getByText(/completed · 2 /).waitFor();
   await page.locator("aside section").last().locator("button").last().click();
   await page.getByText(/completed · 60/).waitFor();
+  const revision = await page
+    .locator("option")
+    .filter({ hasText: "Bilingual 100" })
+    .getAttribute("value");
+  await page.locator("aside select").first().selectOption(revision);
+  await page.getByLabel("concurrency").fill("8");
+  await click("Run benchmark");
+  await page.getByText(/completed · 200/).waitFor();
+  await page.getByText("Passes by category").waitFor();
+  assert.equal(
+    await page.locator("table").nth(1).locator("tbody tr").count(),
+    7,
+  );
   console.log("Browser workflow passed");
 } finally {
   await browser?.close();

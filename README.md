@@ -1,8 +1,14 @@
 # ModelBench
 
-**[v0.1.2](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
+**[v0.2.0](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
 
 A local bilingual LLM evaluation workbench. Compare multiple model configurations against a single immutable dataset, inspect individual answers and export results. The default comparison runs offline after setup.
+
+## Local Qwen3.5 experiment
+
+[View the benchmark report and reproduction steps](reports/README.md) · [100 prompts](bilingual100.json) · [Per-case results](reports/qwen35.json)
+
+Qwen3.5-0.8B Q4_K_M passed **39 of 100** synthetic tasks in one local CPU run. All 100 requests returned valid text. Exact formatting is part of the score. Choose **Bilingual 100** in the dataset menu to compare models by category. The original 30-case mock demo remains the default.
 
 ![Dashboard from the Edge workflow](output/playwright/dashboard.png)
 
@@ -95,7 +101,7 @@ docker compose config -q
 
 The browser script uses installed Edge by default, or Chrome with CHANNEL=chrome. It starts a temporary server on port 8793, leaves an ignored e2e database and refreshes the screenshots.
 
-Local Windows verification with Python 3.12 and Node 22.24.0 passed 18 pytest cases, 5 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The v0.1.0 GitHub Actions build validated the Docker image build. Container startup and live inference remain unverified.
+Local Windows verification with Python 3.12 and Node 22.24.0 passed 21 pytest cases, 5 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The v0.1.0 GitHub Actions build validated the Docker image build. Container startup remains unverified. Live local inference was tested using llama.cpp.
 
 | Local mock | Recorded | Passed | Request errors |
 |---|---:|---:|---:|

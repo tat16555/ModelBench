@@ -1,0 +1,1019 @@
+{
+  "model_sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+  "job": {
+    "revision": "3e4bb580b66182b931d9fb390f222b6244cd391b02ead857ef94763441ac8733",
+    "models": [
+      {
+        "provider": "openai",
+        "model": "Qwen3.5-0.8B-Q4_K_M",
+        "temperature": 0,
+        "stream": false
+      }
+    ],
+    "concurrency": 1,
+    "retries": 0,
+    "timeout": 30
+  },
+  "results": [
+    {
+      "case": 0,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 262.7612999640405,
+      "input_tokens": 30,
+      "output_tokens": 12,
+      "text": "ร้านเปิดวันจันทร์ถึงศุกร์\nร้านปิดวันเสาร์"
+    },
+    {
+      "case": 1,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 205.42400004342198,
+      "input_tokens": 29,
+      "output_tokens": 9,
+      "text": "ใครถือร่ม ตอบ: **แก้ว**"
+    },
+    {
+      "case": 2,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 253.44689993653446,
+      "input_tokens": 45,
+      "output_tokens": 6,
+      "text": "10:45"
+    },
+    {
+      "case": 3,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 137.19200005289167,
+      "input_tokens": 29,
+      "output_tokens": 2,
+      "text": "อนุญาต"
+    },
+    {
+      "case": 4,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 147.62169995810837,
+      "input_tokens": 29,
+      "output_tokens": 4,
+      "text": "ช้างบ้านสาม"
+    },
+    {
+      "case": 5,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 196.5951999882236,
+      "input_tokens": 34,
+      "output_tokens": 5,
+      "text": "ทึบแสง"
+    },
+    {
+      "case": 6,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 144.40519991330802,
+      "input_tokens": 38,
+      "output_tokens": 2,
+      "text": "ลบ"
+    },
+    {
+      "case": 7,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 175.17920001409948,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "นก"
+    },
+    {
+      "case": 8,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 170.7400999730453,
+      "input_tokens": 37,
+      "output_tokens": 2,
+      "text": "ง่าย"
+    },
+    {
+      "case": 9,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 196.68350007850677,
+      "input_tokens": 32,
+      "output_tokens": 4,
+      "text": "704"
+    },
+    {
+      "case": 10,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 189.90450003184378,
+      "input_tokens": 34,
+      "output_tokens": 2,
+      "text": "คา"
+    },
+    {
+      "case": 11,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 208.92909995745867,
+      "input_tokens": 35,
+      "output_tokens": 3,
+      "text": "วันศุกร์"
+    },
+    {
+      "case": 12,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 288.06819999590516,
+      "input_tokens": 30,
+      "output_tokens": 12,
+      "text": "กินระหว่าง รับประทาน กับ เขมือบ ตอบเฉพาะคำตอบ"
+    },
+    {
+      "case": 13,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 139.82419995591044,
+      "input_tokens": 34,
+      "output_tokens": 3,
+      "text": "สถานีกลาง"
+    },
+    {
+      "case": 14,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 265.9407000755891,
+      "input_tokens": 38,
+      "output_tokens": 6,
+      "text": "คำตอบ: บันได"
+    },
+    {
+      "case": 15,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 205.8930000057444,
+      "input_tokens": 33,
+      "output_tokens": 3,
+      "text": "มะม่วง"
+    },
+    {
+      "case": 16,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 164.76720001082867,
+      "input_tokens": 34,
+      "output_tokens": 2,
+      "text": "เพราะ"
+    },
+    {
+      "case": 17,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 278.68350001517683,
+      "input_tokens": 29,
+      "output_tokens": 10,
+      "text": "บัวสูงกว่าต้น แต่เตี้ยกว่าเมฆ"
+    },
+    {
+      "case": 18,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 176.72119999770075,
+      "input_tokens": 28,
+      "output_tokens": 3,
+      "text": "26"
+    },
+    {
+      "case": 19,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 160.41680006310344,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "เร็ว"
+    },
+    {
+      "case": 20,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 167.20590007025748,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "Ben"
+    },
+    {
+      "case": 21,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 193.60980007331818,
+      "input_tokens": 34,
+      "output_tokens": 3,
+      "text": "walks"
+    },
+    {
+      "case": 22,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 171.4022000087425,
+      "input_tokens": 28,
+      "output_tokens": 3,
+      "text": "mousees"
+    },
+    {
+      "case": 23,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 167.46609995607287,
+      "input_tokens": 31,
+      "output_tokens": 3,
+      "text": "teach"
+    },
+    {
+      "case": 24,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 214.61979998275638,
+      "input_tokens": 31,
+      "output_tokens": 4,
+      "text": "abundant"
+    },
+    {
+      "case": 25,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 203.81119998637587,
+      "input_tokens": 38,
+      "output_tokens": 3,
+      "text": "lunch"
+    },
+    {
+      "case": 26,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 164.4497000379488,
+      "input_tokens": 33,
+      "output_tokens": 2,
+      "text": "negative"
+    },
+    {
+      "case": 27,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 192.265999969095,
+      "input_tokens": 34,
+      "output_tokens": 4,
+      "text": "QUICKLY"
+    },
+    {
+      "case": 28,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 180.3708999650553,
+      "input_tokens": 29,
+      "output_tokens": 3,
+      "text": "separate"
+    },
+    {
+      "case": 29,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 173.0131000513211,
+      "input_tokens": 33,
+      "output_tokens": 3,
+      "text": "Ava"
+    },
+    {
+      "case": 30,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 140.4625999275595,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "kite"
+    },
+    {
+      "case": 31,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 233.6830000858754,
+      "input_tokens": 32,
+      "output_tokens": 3,
+      "text": "carrot"
+    },
+    {
+      "case": 32,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 189.30789991281927,
+      "input_tokens": 32,
+      "output_tokens": 2,
+      "text": "two"
+    },
+    {
+      "case": 33,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 211.55350003391504,
+      "input_tokens": 33,
+      "output_tokens": 3,
+      "text": "Oslo"
+    },
+    {
+      "case": 34,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 152.890499914065,
+      "input_tokens": 35,
+      "output_tokens": 2,
+      "text": "no"
+    },
+    {
+      "case": 35,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 264.0645999927074,
+      "input_tokens": 33,
+      "output_tokens": 9,
+      "text": "17*6=102"
+    },
+    {
+      "case": 36,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 208.95749994087964,
+      "input_tokens": 43,
+      "output_tokens": 3,
+      "text": "23"
+    },
+    {
+      "case": 37,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 173.65270003210753,
+      "input_tokens": 44,
+      "output_tokens": 3,
+      "text": "11"
+    },
+    {
+      "case": 38,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 166.4442999754101,
+      "input_tokens": 42,
+      "output_tokens": 3,
+      "text": "24"
+    },
+    {
+      "case": 39,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 172.65500000212342,
+      "input_tokens": 42,
+      "output_tokens": 2,
+      "text": "no"
+    },
+    {
+      "case": 40,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 212.27879996877164,
+      "input_tokens": 32,
+      "output_tokens": 3,
+      "text": "วันจันทร์"
+    },
+    {
+      "case": 41,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 149.1256000008434,
+      "input_tokens": 43,
+      "output_tokens": 2,
+      "text": "4"
+    },
+    {
+      "case": 42,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 221.15610004402697,
+      "input_tokens": 44,
+      "output_tokens": 4,
+      "text": "215"
+    },
+    {
+      "case": 43,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 140.0722999824211,
+      "input_tokens": 33,
+      "output_tokens": 2,
+      "text": "A"
+    },
+    {
+      "case": 44,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 343.8204999547452,
+      "input_tokens": 39,
+      "output_tokens": 12,
+      "text": "2x = 12\nx = 6"
+    },
+    {
+      "case": 45,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 208.21980002801865,
+      "input_tokens": 35,
+      "output_tokens": 3,
+      "text": "48"
+    },
+    {
+      "case": 46,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 184.73330000415444,
+      "input_tokens": 39,
+      "output_tokens": 4,
+      "text": "185"
+    },
+    {
+      "case": 47,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 150.12740006204695,
+      "input_tokens": 38,
+      "output_tokens": 3,
+      "text": "10"
+    },
+    {
+      "case": 48,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 224.0506000816822,
+      "input_tokens": 44,
+      "output_tokens": 6,
+      "text": "23:55"
+    },
+    {
+      "case": 49,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 242.89400002453476,
+      "input_tokens": 46,
+      "output_tokens": 3,
+      "text": "20"
+    },
+    {
+      "case": 50,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 150.26379993651062,
+      "input_tokens": 34,
+      "output_tokens": 2,
+      "text": "0"
+    },
+    {
+      "case": 51,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 229.84809998888522,
+      "input_tokens": 35,
+      "output_tokens": 5,
+      "text": "abc[::-1]"
+    },
+    {
+      "case": 52,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 145.75639995746315,
+      "input_tokens": 38,
+      "output_tokens": 2,
+      "text": "4"
+    },
+    {
+      "case": 53,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 220.32189997844398,
+      "input_tokens": 36,
+      "output_tokens": 6,
+      "text": "17 // 5"
+    },
+    {
+      "case": 54,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 243.95160004496574,
+      "input_tokens": 40,
+      "output_tokens": 2,
+      "text": "1"
+    },
+    {
+      "case": 55,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 188.2927999831736,
+      "input_tokens": 32,
+      "output_tokens": 4,
+      "text": "print([])"
+    },
+    {
+      "case": 56,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 167.95519995503128,
+      "input_tokens": 40,
+      "output_tokens": 2,
+      "text": "7"
+    },
+    {
+      "case": 57,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 158.04420004133135,
+      "input_tokens": 36,
+      "output_tokens": 2,
+      "text": "0"
+    },
+    {
+      "case": 58,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 214.3675999250263,
+      "input_tokens": 38,
+      "output_tokens": 4,
+      "text": "2^6"
+    },
+    {
+      "case": 59,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 389.083500020206,
+      "input_tokens": 37,
+      "output_tokens": 14,
+      "text": "-\".join([\"a\",\"b\"]) output is \"-ab\""
+    },
+    {
+      "case": 60,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 196.30760001018643,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "null"
+    },
+    {
+      "case": 61,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 153.44839997123927,
+      "input_tokens": 34,
+      "output_tokens": 2,
+      "text": "undefined"
+    },
+    {
+      "case": 62,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 187.93899996671826,
+      "input_tokens": 37,
+      "output_tokens": 2,
+      "text": "1"
+    },
+    {
+      "case": 63,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 206.64780004881322,
+      "input_tokens": 44,
+      "output_tokens": 2,
+      "text": "1"
+    },
+    {
+      "case": 64,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 204.65840003453195,
+      "input_tokens": 37,
+      "output_tokens": 4,
+      "text": "ZeroDivisionError"
+    },
+    {
+      "case": 65,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 365.28189992532134,
+      "input_tokens": 43,
+      "output_tokens": 15,
+      "text": "{\"name\": \"Iris\", \"age\": 26}"
+    },
+    {
+      "case": 66,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 232.37730003893375,
+      "input_tokens": 34,
+      "output_tokens": 6,
+      "text": "{\"active\": true}"
+    },
+    {
+      "case": 67,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 233.67169999983162,
+      "input_tokens": 35,
+      "output_tokens": 10,
+      "text": "[\"5\", \"9\", \"2\"]"
+    },
+    {
+      "case": 68,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 1240.593000082299,
+      "input_tokens": 41,
+      "output_tokens": 75,
+      "text": "```json\n[\n  {\n    \"name\": \"ชาไทย\",\n    \"qty\": 3\n  },\n  {\n    \"name\": \"ชาดำ\",\n    \"qty\": 2\n  },\n  {\n    \"name\": \"ชาขาว\",\n    \"qty\": 1\n  }\n]\n```"
+    },
+    {
+      "case": 69,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 299.48499996680766,
+      "input_tokens": 37,
+      "output_tokens": 8,
+      "text": "{\"total\": 20}"
+    },
+    {
+      "case": 70,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 356.02409997954965,
+      "input_tokens": 34,
+      "output_tokens": 15,
+      "text": "```json\n{\n  \"email\": null\n}\n```"
+    },
+    {
+      "case": 71,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 361.7623000172898,
+      "input_tokens": 37,
+      "output_tokens": 15,
+      "text": "{\"city\": \"Lima\", \"country\": \"Peru\"}"
+    },
+    {
+      "case": 72,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 364.92049996741116,
+      "input_tokens": 32,
+      "output_tokens": 15,
+      "text": "```json\n[2, 4, 6]\n```"
+    },
+    {
+      "case": 73,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 377.4226000532508,
+      "input_tokens": 36,
+      "output_tokens": 17,
+      "text": "```json\n{\n  \"result\": 42\n}\n```"
+    },
+    {
+      "case": 74,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 263.75030004419386,
+      "input_tokens": 31,
+      "output_tokens": 6,
+      "text": "{\"offline\": false}"
+    },
+    {
+      "case": 75,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 209.56160000059754,
+      "input_tokens": 33,
+      "output_tokens": 7,
+      "text": "[\"red\", \"blue\"]"
+    },
+    {
+      "case": 76,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 354.96600007172674,
+      "input_tokens": 31,
+      "output_tokens": 15,
+      "text": "```json\n{\n  \"tags\": []\n}\n```"
+    },
+    {
+      "case": 77,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 314.5760999759659,
+      "input_tokens": 39,
+      "output_tokens": 14,
+      "text": "{\"code\": \"X7\", \"priority\": 2}"
+    },
+    {
+      "case": 78,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 298.517300048843,
+      "input_tokens": 40,
+      "output_tokens": 13,
+      "text": "{\"x\": 2, \"y\": -1}"
+    },
+    {
+      "case": 79,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 343.05779996793717,
+      "input_tokens": 38,
+      "output_tokens": 12,
+      "text": "```json\n[3, 5]\n```"
+    },
+    {
+      "case": 80,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 128.85380000807345,
+      "input_tokens": 29,
+      "output_tokens": 3,
+      "text": "ORBIT"
+    },
+    {
+      "case": 81,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 149.02600005734712,
+      "input_tokens": 31,
+      "output_tokens": 4,
+      "text": "987"
+    },
+    {
+      "case": 82,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 126.5265999827534,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "_"
+    },
+    {
+      "case": 83,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 156.47070005070418,
+      "input_tokens": 35,
+      "output_tokens": 4,
+      "text": "red green blue"
+    },
+    {
+      "case": 84,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 265.5548000475392,
+      "input_tokens": 31,
+      "output_tokens": 7,
+      "text": "a1b2c3"
+    },
+    {
+      "case": 85,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 113.77119994722307,
+      "input_tokens": 25,
+      "output_tokens": 2,
+      "text": "อ"
+    },
+    {
+      "case": 86,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 122.48959997668862,
+      "input_tokens": 32,
+      "output_tokens": 2,
+      "text": "a"
+    },
+    {
+      "case": 87,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 156.6350000211969,
+      "input_tokens": 33,
+      "output_tokens": 5,
+      "text": "0007"
+    },
+    {
+      "case": 88,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 164.99720001593232,
+      "input_tokens": 31,
+      "output_tokens": 5,
+      "text": "one two three."
+    },
+    {
+      "case": 89,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 198.62239994108677,
+      "input_tokens": 31,
+      "output_tokens": 2,
+      "text": "ขาว"
+    },
+    {
+      "case": 90,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 195.6460999790579,
+      "input_tokens": 42,
+      "output_tokens": 5,
+      "text": "GATE 1"
+    },
+    {
+      "case": 91,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 161.5506000816822,
+      "input_tokens": 42,
+      "output_tokens": 3,
+      "text": "B7"
+    },
+    {
+      "case": 92,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 139.5941999508068,
+      "input_tokens": 44,
+      "output_tokens": 2,
+      "text": "UNKNOWN"
+    },
+    {
+      "case": 93,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 144.3748000310734,
+      "input_tokens": 47,
+      "output_tokens": 2,
+      "text": "8"
+    },
+    {
+      "case": 94,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 135.91170008294284,
+      "input_tokens": 42,
+      "output_tokens": 2,
+      "text": "UNKNOWN"
+    },
+    {
+      "case": 95,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 209.20839998871088,
+      "input_tokens": 40,
+      "output_tokens": 2,
+      "text": "Jo"
+    },
+    {
+      "case": 96,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 194.88129997625947,
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "text": "นิดซื้อสมุดสีฟ้า"
+    },
+    {
+      "case": 97,
+      "passed": false,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 199.8102000216022,
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "text": "ร้านดาวหยุดวันอาทิตย์"
+    },
+    {
+      "case": 98,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 160.75490007642657,
+      "input_tokens": 45,
+      "output_tokens": 2,
+      "text": "UNKNOWN"
+    },
+    {
+      "case": 99,
+      "passed": true,
+      "error": null,
+      "evaluation_error": null,
+      "provider_ms": 162.76960005052388,
+      "input_tokens": 43,
+      "output_tokens": 3,
+      "text": "Pine"
+    }
+  ]
+}

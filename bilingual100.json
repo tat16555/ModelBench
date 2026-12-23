@@ -1,0 +1,705 @@
+{
+  "name": "Bilingual 100 · Skills & Grounding",
+  "cases": [
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "ร้านเปิดวันจันทร์ถึงศุกร์ วันนี้วันเสาร์ ร้านเปิดหรือปิด ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ปิด"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "มีนาฝากร่มไว้กับแก้ว ตอนนี้ใครถือร่ม ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "แก้ว"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "รถออกเวลา 09:30 น. เลื่อนออกไป 15 นาที เวลาใหม่คือเท่าไร ใช้รูปแบบ HH:MM ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "09:45"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เลือกคำสะกดถูก ระหว่าง อนุญาต กับ อนุญาติ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "อนุญาต"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เติมลักษณนามของช้างบ้าน ช้างบ้านสาม___ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "เชือก"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เลือกคำตรงข้ามของคำว่า โปร่งใส ระหว่าง ทึบแสง กับ สว่าง ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ทึบแสง"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "ข้อความ 'รอนานมาก อาหารก็เย็น' มีอารมณ์เชิงบวกหรือลบ ตอบ บวก หรือ ลบ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ลบ"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "จากประโยค 'นกส่งจดหมายให้ฝน' ใครเป็นผู้รับ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ฝน"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "คำว่า 'หมู' ในประโยค 'ข้อสอบนี้หมูมาก' หมายถึง ง่าย หรือ ยาก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ง่าย"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เขียนเลขไทย ๗๐๔ เป็นเลขอารบิก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "704"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เรียง กา ขา คา ตามพจนานุกรมไทย แล้วตอบเฉพาะคำสุดท้าย ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "คา"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "จากข้อความ 'พรุ่งนี้เป็นวันศุกร์' เมื่อวานคือวันอะไร ขึ้นต้นด้วยวัน ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "วันพุธ"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เลือกคำสุภาพสำหรับ กิน ระหว่าง รับประทาน กับ เขมือบ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "รับประทาน"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "สถานีถัดจากคลองคือสวน ถัดจากสวนคือตลาด สถานีใดอยู่ตรงกลาง ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "สวน"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "ป้ายเขียนว่า 'งดใช้ลิฟต์' ควรเดินทางใด ระหว่าง บันได กับ ลิฟต์ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "บันได"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เลือกคำที่ไม่ใช่ผลไม้ มะม่วง ทุเรียน กะหล่ำปลี ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "กะหล่ำปลี"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เติมคำในช่องว่าง 'ฝนตก___ถนนเปียก' เลือก จึง หรือ เพราะ ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "จึง"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "บัวสูงกว่าต้น แต่เตี้ยกว่าเมฆ ใครสูงที่สุด ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "เมฆ"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เปลี่ยนคำว่า ยี่สิบหก เป็นตัวเลขอารบิก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "26"
+    },
+    {
+      "category": "Thai",
+      "language": "th",
+      "prompt": "เลือกคำที่มีความหมายเหมือนคำว่า เร็ว ระหว่าง ไว กับ ช้า ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ไว"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Mira lent Ben a book. Who borrowed it? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "Ben"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Pick the correct verb: She (walk / walks) home daily. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "walks"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Write the plural of mouse in lowercase. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "mice"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "What is the past tense of teach? Use lowercase. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "taught"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Which is the opposite of scarce: rare or abundant? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "abundant"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "The parcel arrived after lunch but before dinner. Which meal came first: lunch or dinner? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "lunch"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Classify 'I regret this purchase' as positive or negative. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "negative"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "In 'The brick sank quickly', which word is an adverb? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "quickly"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Choose the correct spelling: separate or seperate. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "separate"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "In 'The door was painted by Ava', who painted it? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "Ava"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Which word rhymes with light: kite or lake? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "kite"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Choose the odd one out: violin, trumpet, carrot. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "carrot"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "Complete with fewer or less: We have ___ chairs today. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "fewer"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "What city is named in 'The train from Oslo was delayed'? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "Oslo"
+    },
+    {
+      "category": "English",
+      "language": "en",
+      "prompt": "A sign says No entry. Is entry allowed? Answer yes or no. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "no"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "What is 17 multiplied by 6? Use digits. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "102"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "A box holds 24 eggs. A quarter of them break. How many remain unbroken? Use digits. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "18"
+    },
+    {
+      "category": "Reasoning",
+      "language": "th",
+      "prompt": "มีลูกอม 35 เม็ด แบ่งเท่ากันให้เด็ก 5 คน แต่ละคนได้กี่เม็ด ตอบเป็นตัวเลขอารบิก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "7"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "Next integer in a doubling sequence: 3, 6, 12, 24, ? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "48"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "All dax are red. No red things are blue. Can a dax be blue? Answer yes or no. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "no"
+    },
+    {
+      "category": "Reasoning",
+      "language": "th",
+      "prompt": "วันนี้วันจันทร์ อีก 10 วันเป็นวันอะไร ขึ้นต้นด้วยวัน ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "วันพฤหัสบดี"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "What is the median of 9, 3, 7, 2, 4? Use digits. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "4"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "If 3 pens cost 21 coins, what do 5 pens cost at the same rate? Use digits. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "35"
+    },
+    {
+      "category": "Reasoning",
+      "language": "th",
+      "prompt": "ถ้า A มากกว่า B และ B มากกว่า C ตัวใดน้อยที่สุด ตอบเป็นตัวอักษรเดียว ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "C"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "Solve 2x + 7 = 19. Give x as a digit. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "6"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "A rectangle is 4 by 9. Give its perimeter in digits. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "26"
+    },
+    {
+      "category": "Reasoning",
+      "language": "th",
+      "prompt": "ราคาเดิม 200 บาท ลด 15 เปอร์เซ็นต์ เหลือกี่บาท ตอบเป็นตัวเลขอารบิก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "170"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "How many even integers are strictly between 2 and 12? Give a digit. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "4"
+    },
+    {
+      "category": "Reasoning",
+      "language": "en",
+      "prompt": "A bus leaves at 23:50 and travels 35 minutes. Give arrival in HH:MM. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "00:25"
+    },
+    {
+      "category": "Reasoning",
+      "language": "th",
+      "prompt": "มีขาแมวรวม 20 ขา แมวทุกตัวมี 4 ขา มีแมวกี่ตัว ตอบเป็นตัวเลขอารบิก ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "5"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(sum(range(5))) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "10"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(\"abc\"[::-1]) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "cba"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print([4,8,9][-2]) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "8"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(17 // 5) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "3"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(len(set([1,1,2,3]))) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "3"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(bool([])) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "False"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print({\"x\":2}.get(\"y\",7)) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "7"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(\"banana\".count(\"an\")) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "2"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(2 ** 3 ** 2) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "512"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: What does print(\"-\".join([\"a\",\"b\"])) output? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "a-b"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "JavaScript: What does console.log(typeof null) print? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "object"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "JavaScript: What does console.log(2 === \"2\") print? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "false"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "JavaScript: What does console.log([1,2,3].length) print? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "3"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "SQL: A column has values 5, NULL, 5. What does COUNT(DISTINCT col) return? Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "1"
+    },
+    {
+      "category": "Code",
+      "language": "en",
+      "prompt": "Python 3: Name the exception raised by 1/0, without punctuation. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "ZeroDivisionError"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Extract name and age as keys name (string), age (integer) from 'Iris is 26'. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"name\":\"Iris\",\"age\":26}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Convert 'active: yes' into an object with boolean key active. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"active\":true}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Sort the integers 9,2,5 ascending into a JSON array. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":[2,5,9]}"
+    },
+    {
+      "category": "JSON",
+      "language": "th",
+      "prompt": "สินค้า ชา จำนวน 3 ชิ้น ใส่ชื่อสินค้าในคีย์ item และจำนวนเต็มในคีย์ qty ตอบเป็น JSON เท่านั้น ห้ามมีคีย์อื่น",
+      "metric": "schema",
+      "expected": "{\"const\":{\"item\":\"ชา\",\"qty\":3}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Store the sum of 12 and 8 as an integer in key total. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"total\":20}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Return an object with key email set to null for a missing address. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"email\":null}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Extract city and country from 'Lima, Peru' using keys city and country. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"city\":\"Lima\",\"country\":\"Peru\"}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Return the first three positive even integers as a JSON array. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":[2,4,6]}"
+    },
+    {
+      "category": "JSON",
+      "language": "th",
+      "prompt": "ใส่จำนวนเต็มของผลคูณ 6 กับ 7 ในคีย์ result ตอบเป็น JSON เท่านั้น ห้ามมีคีย์อื่น",
+      "metric": "schema",
+      "expected": "{\"const\":{\"result\":42}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Convert 'offline' to a boolean under key online. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"online\":false}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Split red/blue into an array of two strings in original order. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":[\"red\",\"blue\"]}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Create an object with key tags containing an empty array. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"tags\":[]}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Parse code X7 and priority 2 into keys code (string) and priority (integer). Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"code\":\"X7\",\"priority\":2}}"
+    },
+    {
+      "category": "JSON",
+      "language": "en",
+      "prompt": "Return an object with key point containing keys x and y with values 2 and -1 respectively. Return only JSON with no extra keys.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"point\":{\"x\":2,\"y\":-1}}}"
+    },
+    {
+      "category": "JSON",
+      "language": "th",
+      "prompt": "แปลงเลขไทย ๓ และ ๕ เป็นอาร์เรย์ตัวเลขตามลำดับ ตอบเป็น JSON เท่านั้น ห้ามมีคีย์อื่น",
+      "metric": "schema",
+      "expected": "{\"const\":[3,5]}"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Uppercase only the word orbit. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "ORBIT"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Return the last three characters of ABC987. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "987"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Join cat and dog in order with a single underscore. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "cat_dog"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Reverse the order of words in 'red green blue' using single spaces. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "blue green red"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Remove every digit from a1b2c3. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "abc"
+    },
+    {
+      "category": "Instructions",
+      "language": "th",
+      "prompt": "ตอบเฉพาะตัวอักษรแรกของคำว่า มะนาว ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "ม"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Return the second comma-separated field of a,b,c,d. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "b"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Write the number 7 padded with leading zeros to width four. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "0007"
+    },
+    {
+      "category": "Instructions",
+      "language": "en",
+      "prompt": "Replace spaces in 'one two three' with periods. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "one.two.three"
+    },
+    {
+      "category": "Instructions",
+      "language": "th",
+      "prompt": "จากชุดคำ แดง เขียว ขาว ตอบคำที่สองเท่านั้น ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "เขียว"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Flight NX8 departs at noon.' Which gate? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Flight MK3 uses gate B7.' Which gate? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "B7"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Tala owns a dog.' What is the dog's name? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Unit P has 8 seats.' How many seats in unit P? Give digits or UNKNOWN if missing. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "8"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'The event is on Friday.' Which city hosts it? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Jo manages project Fern.' Who manages Fern? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "Jo"
+    },
+    {
+      "category": "Grounding",
+      "language": "th",
+      "prompt": "ใช้เฉพาะข้อความ 'นิดซื้อสมุดสีฟ้า' สมุดราคาเท่าไร ถ้าไม่มีข้อมูลตอบ UNKNOWN ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Grounding",
+      "language": "th",
+      "prompt": "ใช้เฉพาะข้อความ 'ร้านดาวหยุดวันอาทิตย์' ร้านดาวหยุดวันอะไร ถ้าไม่มีข้อมูลตอบ UNKNOWN ตอบเฉพาะคำตอบ ไม่ต้องอธิบาย",
+      "metric": "exact",
+      "expected": "วันอาทิตย์"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Parcel A weighs 3 kg.' What is parcel B's weight? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Grounding",
+      "language": "en",
+      "prompt": "Use only this note: 'Route R ends at Pine.' Where does route R end? If missing reply UNKNOWN. Return only the answer, without explanation.",
+      "metric": "exact",
+      "expected": "Pine"
+    }
+  ]
+}
