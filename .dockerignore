@@ -11,4 +11,5 @@
 !alembic.ini
 !sample.json
 !bilingual100.json
+!hard100.json
 **/__pycache__

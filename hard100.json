@@ -1,0 +1,705 @@
+{
+  "name": "Hard 100 · Paired Thai and English",
+  "cases": [
+    {
+      "category": "Routing",
+      "language": "en",
+      "prompt": "Directed graph. AB:4 would mean A to B costs 4. What is the minimum total cost from A to F?\nAB:4 AC:2 AD:9 CB:1 BD:3 BE:4 CD:6 DE:1 DF:7 EF:3\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "10"
+    },
+    {
+      "category": "Routing",
+      "language": "th",
+      "prompt": "กราฟมีทิศทาง เช่น AB:4 หมายถึง A ไป B มีค่าใช้จ่าย 4 จาก A ไป F มีค่าใช้จ่ายรวมน้อยที่สุดเท่าไร\nAB:4 AC:2 AD:9 CB:1 BD:3 BE:4 CD:6 DE:1 DF:7 EF:3\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "10"
+    },
+    {
+      "category": "Scheduling",
+      "language": "en",
+      "prompt": "Jobs are (start,end,reward). One worker. End and start can coincide. What is the maximum reward from non-overlapping whole jobs?\n[(0, 4, 8), (1, 3, 6), (3, 6, 7), (4, 8, 13), (6, 9, 9), (8, 10, 5), (9, 11, 6)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "28"
+    },
+    {
+      "category": "Scheduling",
+      "language": "th",
+      "prompt": "งานแต่ละชิ้นระบุ (เริ่ม,จบ,รางวัล) คนเดียวรับงานเต็มชิ้นที่เวลาไม่ทับกันได้ เวลาเริ่มตรงเวลาจบอีกงานได้ รางวัลรวมสูงสุดเท่าไร\n[(0, 4, 8), (1, 3, 6), (3, 6, 7), (4, 8, 13), (6, 9, 9), (8, 10, 5), (9, 11, 6)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "28"
+    },
+    {
+      "category": "Packing",
+      "language": "en",
+      "prompt": "Choose exactly three distinct items (weight,value). Total weight must not exceed 13. Find the maximum total value.\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "27"
+    },
+    {
+      "category": "Packing",
+      "language": "th",
+      "prompt": "เลือกของต่างกัน 3 ชิ้นพอดี แต่ละคู่คือ (น้ำหนัก,มูลค่า) น้ำหนักรวมไม่เกิน 13 มูลค่ารวมสูงสุดเท่าไร\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "27"
+    },
+    {
+      "category": "Python",
+      "language": "en",
+      "prompt": "Trace Python 3.12 without executing. What integer is printed?\na = [[0]] * 3\na[0].append(4)\na[1] = [7]\nprint(sum(map(sum,a)))\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Python",
+      "language": "th",
+      "prompt": "ไล่โค้ด Python 3.12 โดยไม่รัน พิมพ์จำนวนเต็มใดออกมา\na = [[0]] * 3\na[0].append(4)\na[1] = [7]\nprint(sum(map(sum,a)))\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Overlap",
+      "language": "en",
+      "prompt": "Each session covers [start,end) in minutes. For how many minutes in total are at least two sessions active? Count each minute once.\n[(1, 7), (3, 10), (6, 9), (8, 14), (12, 14), (14, 21)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "9"
+    },
+    {
+      "category": "Overlap",
+      "language": "th",
+      "prompt": "แต่ละช่วงเริ่มที่นาทีแรกและไม่รวมนาทีจบ รวมแล้วมีกี่นาทีที่มีอย่างน้อยสองช่วงทำงานพร้อมกัน นับแต่ละนาทีครั้งเดียว\n[(1, 7), (3, 10), (6, 9), (8, 14), (12, 14), (14, 21)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "9"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "en",
+      "prompt": "Records are (id,version,balance), out of order. Keep only the highest version per id, including zero. Return a JSON object with keys sum (total balance) and positive (number of ids with balance > 0).\n[[\"A\", 1, 10], [\"B\", 3, 7], [\"A\", 4, 8], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 3], [\"C\", 5, 0], [\"A\", 2, 14]]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":18,\"positive\":3}}"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "th",
+      "prompt": "ข้อมูล (รหัส,เวอร์ชัน,ยอด) ไม่เรียงลำดับ เก็บเฉพาะเวอร์ชันสูงสุดต่อรหัสแม้ยอดเป็นศูนย์ ตอบ JSON มีคีย์ sum (ยอดรวม) กับ positive (จำนวนรหัสที่ยอดมากกว่าศูนย์)\n[[\"A\", 1, 10], [\"B\", 3, 7], [\"A\", 4, 8], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 3], [\"C\", 5, 0], [\"A\", 2, 14]]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":18,\"positive\":3}}"
+    },
+    {
+      "category": "Dependencies",
+      "language": "en",
+      "prompt": "Tasks run in parallel when possible from time 0. Each entry is task:duration:prerequisites. A task needs ALL prerequisites finished. Earliest finish time of F?\nA:2:- B:6:- C:4:A D:3:AB E:7:C F:2:DE\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Dependencies",
+      "language": "th",
+      "prompt": "งานเริ่มได้ตั้งแต่เวลา 0 ทำพร้อมกันได้ แต่ต้องรอทุกงานที่ระบุเสร็จก่อน รูปแบบ งาน:ระยะเวลา:งานที่ต้องรอ งาน F เสร็จเร็วที่สุดเวลาใด\nA:2:- B:6:- C:4:A D:3:AB E:7:C F:2:DE\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Windows",
+      "language": "en",
+      "prompt": "Take all consecutive length-3 windows, stride 1. Count those with mean strictly greater than 7. Return JSON with keys count and maxSum (largest sum among ALL windows).\n[13, 7, 2, 19, 8, 11, 3]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":5,\"maxSum\":38}}"
+    },
+    {
+      "category": "Windows",
+      "language": "th",
+      "prompt": "เลื่อนหน้าต่างขนาด 3 ทีละหนึ่งช่อง นับหน้าต่างที่ค่าเฉลี่ยมากกว่า 7 อย่างเคร่งครัด ตอบ JSON คีย์ count และ maxSum (ผลรวมสูงสุดจากทุกหน้าต่าง)\n[13, 7, 2, 19, 8, 11, 3]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":5,\"maxSum\":38}}"
+    },
+    {
+      "category": "Entailment",
+      "language": "en",
+      "prompt": "Use only forward chaining. ! is negation, & means AND. Is D proved? YES if proved, NO if its negation is proved, UNKNOWN otherwise.\nA -> B, B -> C, C -> !D, A\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "NO"
+    },
+    {
+      "category": "Entailment",
+      "language": "th",
+      "prompt": "อนุมานตามลูกศรไปข้างหน้าเท่านั้น ! คือปฏิเสธ & คือและ ถ้าพิสูจน์ D ได้ตอบ YES ถ้าพิสูจน์คำปฏิเสธได้ตอบ NO นอกนั้นตอบ UNKNOWN\nA -> B, B -> C, C -> !D, A\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "NO"
+    },
+    {
+      "category": "Counting",
+      "language": "en",
+      "prompt": "Start on step 0. Move up 1 or 2 each time. Never land on a forbidden step. How many distinct sequences reach exactly step 20? Forbidden steps:\n[4, 11, 17]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "240"
+    },
+    {
+      "category": "Counting",
+      "language": "th",
+      "prompt": "เริ่มที่ขั้น 0 ขึ้นครั้งละ 1 หรือ 2 ขั้น ห้ามเหยียบขั้นต้องห้าม มีลำดับการก้าวต่างกันกี่แบบที่จบตรงขั้น 20 ขั้นต้องห้ามคือ\n[4, 11, 17]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "240"
+    },
+    {
+      "category": "Routing",
+      "language": "en",
+      "prompt": "Directed graph. AB:4 would mean A to B costs 4. What is the minimum total cost from A to F?\nAB:5 AC:3 AD:10 CB:2 BD:3 BE:4 CD:5 DE:1 DF:7 EF:4\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "13"
+    },
+    {
+      "category": "Routing",
+      "language": "th",
+      "prompt": "กราฟมีทิศทาง เช่น AB:4 หมายถึง A ไป B มีค่าใช้จ่าย 4 จาก A ไป F มีค่าใช้จ่ายรวมน้อยที่สุดเท่าไร\nAB:5 AC:3 AD:10 CB:2 BD:3 BE:4 CD:5 DE:1 DF:7 EF:4\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "13"
+    },
+    {
+      "category": "Scheduling",
+      "language": "en",
+      "prompt": "Jobs are (start,end,reward). One worker. End and start can coincide. What is the maximum reward from non-overlapping whole jobs?\n[(0, 4, 9), (1, 3, 6), (3, 6, 8), (4, 8, 13), (6, 9, 9), (8, 10, 6), (9, 11, 6)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "29"
+    },
+    {
+      "category": "Scheduling",
+      "language": "th",
+      "prompt": "งานแต่ละชิ้นระบุ (เริ่ม,จบ,รางวัล) คนเดียวรับงานเต็มชิ้นที่เวลาไม่ทับกันได้ เวลาเริ่มตรงเวลาจบอีกงานได้ รางวัลรวมสูงสุดเท่าไร\n[(0, 4, 9), (1, 3, 6), (3, 6, 8), (4, 8, 13), (6, 9, 9), (8, 10, 6), (9, 11, 6)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "29"
+    },
+    {
+      "category": "Packing",
+      "language": "en",
+      "prompt": "Choose exactly three distinct items (weight,value). Total weight must not exceed 14. Find the maximum total value.\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "30"
+    },
+    {
+      "category": "Packing",
+      "language": "th",
+      "prompt": "เลือกของต่างกัน 3 ชิ้นพอดี แต่ละคู่คือ (น้ำหนัก,มูลค่า) น้ำหนักรวมไม่เกิน 14 มูลค่ารวมสูงสุดเท่าไร\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "30"
+    },
+    {
+      "category": "Python",
+      "language": "en",
+      "prompt": "Trace Python 3.12 without executing. What integer is printed?\nx = [1,2,3,4]\ny = x[1:]\nx[2] = 10\ny.append(x.pop())\nprint(sum(x)-sum(y))\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "0"
+    },
+    {
+      "category": "Python",
+      "language": "th",
+      "prompt": "ไล่โค้ด Python 3.12 โดยไม่รัน พิมพ์จำนวนเต็มใดออกมา\nx = [1,2,3,4]\ny = x[1:]\nx[2] = 10\ny.append(x.pop())\nprint(sum(x)-sum(y))\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "0"
+    },
+    {
+      "category": "Overlap",
+      "language": "en",
+      "prompt": "Each session covers [start,end) in minutes. For how many minutes in total are at least two sessions active? Count each minute once.\n[(1, 7), (4, 11), (6, 9), (8, 14), (12, 15), (14, 21)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "10"
+    },
+    {
+      "category": "Overlap",
+      "language": "th",
+      "prompt": "แต่ละช่วงเริ่มที่นาทีแรกและไม่รวมนาทีจบ รวมแล้วมีกี่นาทีที่มีอย่างน้อยสองช่วงทำงานพร้อมกัน นับแต่ละนาทีครั้งเดียว\n[(1, 7), (4, 11), (6, 9), (8, 14), (12, 15), (14, 21)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "10"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "en",
+      "prompt": "Records are (id,version,balance), out of order. Keep only the highest version per id, including zero. Return a JSON object with keys sum (total balance) and positive (number of ids with balance > 0).\n[[\"A\", 1, 10], [\"B\", 3, 8], [\"A\", 4, 9], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 0], [\"C\", 5, 0], [\"A\", 2, 14]]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":17,\"positive\":2}}"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "th",
+      "prompt": "ข้อมูล (รหัส,เวอร์ชัน,ยอด) ไม่เรียงลำดับ เก็บเฉพาะเวอร์ชันสูงสุดต่อรหัสแม้ยอดเป็นศูนย์ ตอบ JSON มีคีย์ sum (ยอดรวม) กับ positive (จำนวนรหัสที่ยอดมากกว่าศูนย์)\n[[\"A\", 1, 10], [\"B\", 3, 8], [\"A\", 4, 9], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 0], [\"C\", 5, 0], [\"A\", 2, 14]]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":17,\"positive\":2}}"
+    },
+    {
+      "category": "Dependencies",
+      "language": "en",
+      "prompt": "Tasks run in parallel when possible from time 0. Each entry is task:duration:prerequisites. A task needs ALL prerequisites finished. Earliest finish time of F?\nA:3:- B:6:- C:4:A D:5:AB E:7:C F:2:DE\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "16"
+    },
+    {
+      "category": "Dependencies",
+      "language": "th",
+      "prompt": "งานเริ่มได้ตั้งแต่เวลา 0 ทำพร้อมกันได้ แต่ต้องรอทุกงานที่ระบุเสร็จก่อน รูปแบบ งาน:ระยะเวลา:งานที่ต้องรอ งาน F เสร็จเร็วที่สุดเวลาใด\nA:3:- B:6:- C:4:A D:5:AB E:7:C F:2:DE\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "16"
+    },
+    {
+      "category": "Windows",
+      "language": "en",
+      "prompt": "Take all consecutive length-3 windows, stride 1. Count those with mean strictly greater than 8. Return JSON with keys count and maxSum (largest sum among ALL windows).\n[13, 8, 2, 19, 7, 11, 4]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":3,\"maxSum\":37}}"
+    },
+    {
+      "category": "Windows",
+      "language": "th",
+      "prompt": "เลื่อนหน้าต่างขนาด 3 ทีละหนึ่งช่อง นับหน้าต่างที่ค่าเฉลี่ยมากกว่า 8 อย่างเคร่งครัด ตอบ JSON คีย์ count และ maxSum (ผลรวมสูงสุดจากทุกหน้าต่าง)\n[13, 8, 2, 19, 7, 11, 4]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":3,\"maxSum\":37}}"
+    },
+    {
+      "category": "Entailment",
+      "language": "en",
+      "prompt": "Use only forward chaining. ! is negation, & means AND. Is D proved? YES if proved, NO if its negation is proved, UNKNOWN otherwise.\nA -> B, B -> C, D -> C, A\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Entailment",
+      "language": "th",
+      "prompt": "อนุมานตามลูกศรไปข้างหน้าเท่านั้น ! คือปฏิเสธ & คือและ ถ้าพิสูจน์ D ได้ตอบ YES ถ้าพิสูจน์คำปฏิเสธได้ตอบ NO นอกนั้นตอบ UNKNOWN\nA -> B, B -> C, D -> C, A\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Counting",
+      "language": "en",
+      "prompt": "Start on step 0. Move up 1 or 2 each time. Never land on a forbidden step. How many distinct sequences reach exactly step 23? Forbidden steps:\n[5, 11, 18]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "1000"
+    },
+    {
+      "category": "Counting",
+      "language": "th",
+      "prompt": "เริ่มที่ขั้น 0 ขึ้นครั้งละ 1 หรือ 2 ขั้น ห้ามเหยียบขั้นต้องห้าม มีลำดับการก้าวต่างกันกี่แบบที่จบตรงขั้น 23 ขั้นต้องห้ามคือ\n[5, 11, 18]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "1000"
+    },
+    {
+      "category": "Routing",
+      "language": "en",
+      "prompt": "Directed graph. AB:4 would mean A to B costs 4. What is the minimum total cost from A to F?\nAB:6 AC:4 AD:11 CB:3 BD:3 BE:4 CD:4 DE:1 DF:7 EF:5\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "14"
+    },
+    {
+      "category": "Routing",
+      "language": "th",
+      "prompt": "กราฟมีทิศทาง เช่น AB:4 หมายถึง A ไป B มีค่าใช้จ่าย 4 จาก A ไป F มีค่าใช้จ่ายรวมน้อยที่สุดเท่าไร\nAB:6 AC:4 AD:11 CB:3 BD:3 BE:4 CD:4 DE:1 DF:7 EF:5\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "14"
+    },
+    {
+      "category": "Scheduling",
+      "language": "en",
+      "prompt": "Jobs are (start,end,reward). One worker. End and start can coincide. What is the maximum reward from non-overlapping whole jobs?\n[(0, 4, 10), (1, 3, 6), (3, 6, 9), (4, 8, 13), (6, 9, 9), (8, 10, 7), (9, 11, 6)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "30"
+    },
+    {
+      "category": "Scheduling",
+      "language": "th",
+      "prompt": "งานแต่ละชิ้นระบุ (เริ่ม,จบ,รางวัล) คนเดียวรับงานเต็มชิ้นที่เวลาไม่ทับกันได้ เวลาเริ่มตรงเวลาจบอีกงานได้ รางวัลรวมสูงสุดเท่าไร\n[(0, 4, 10), (1, 3, 6), (3, 6, 9), (4, 8, 13), (6, 9, 9), (8, 10, 7), (9, 11, 6)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "30"
+    },
+    {
+      "category": "Packing",
+      "language": "en",
+      "prompt": "Choose exactly three distinct items (weight,value). Total weight must not exceed 15. Find the maximum total value.\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "31"
+    },
+    {
+      "category": "Packing",
+      "language": "th",
+      "prompt": "เลือกของต่างกัน 3 ชิ้นพอดี แต่ละคู่คือ (น้ำหนัก,มูลค่า) น้ำหนักรวมไม่เกิน 15 มูลค่ารวมสูงสุดเท่าไร\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "31"
+    },
+    {
+      "category": "Python",
+      "language": "en",
+      "prompt": "Trace Python 3.12 without executing. What integer is printed?\nf = [lambda x: x+i for i in range(4)]\nprint(sum(g(2) for g in f))\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "20"
+    },
+    {
+      "category": "Python",
+      "language": "th",
+      "prompt": "ไล่โค้ด Python 3.12 โดยไม่รัน พิมพ์จำนวนเต็มใดออกมา\nf = [lambda x: x+i for i in range(4)]\nprint(sum(g(2) for g in f))\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "20"
+    },
+    {
+      "category": "Overlap",
+      "language": "en",
+      "prompt": "Each session covers [start,end) in minutes. For how many minutes in total are at least two sessions active? Count each minute once.\n[(1, 7), (5, 12), (6, 9), (8, 14), (12, 16), (14, 21)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "11"
+    },
+    {
+      "category": "Overlap",
+      "language": "th",
+      "prompt": "แต่ละช่วงเริ่มที่นาทีแรกและไม่รวมนาทีจบ รวมแล้วมีกี่นาทีที่มีอย่างน้อยสองช่วงทำงานพร้อมกัน นับแต่ละนาทีครั้งเดียว\n[(1, 7), (5, 12), (6, 9), (8, 14), (12, 16), (14, 21)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "11"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "en",
+      "prompt": "Records are (id,version,balance), out of order. Keep only the highest version per id, including zero. Return a JSON object with keys sum (total balance) and positive (number of ids with balance > 0).\n[[\"A\", 1, 10], [\"B\", 3, 9], [\"A\", 4, 10], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 5], [\"C\", 5, 0], [\"A\", 2, 14]]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":24,\"positive\":3}}"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "th",
+      "prompt": "ข้อมูล (รหัส,เวอร์ชัน,ยอด) ไม่เรียงลำดับ เก็บเฉพาะเวอร์ชันสูงสุดต่อรหัสแม้ยอดเป็นศูนย์ ตอบ JSON มีคีย์ sum (ยอดรวม) กับ positive (จำนวนรหัสที่ยอดมากกว่าศูนย์)\n[[\"A\", 1, 10], [\"B\", 3, 9], [\"A\", 4, 10], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 5], [\"C\", 5, 0], [\"A\", 2, 14]]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":24,\"positive\":3}}"
+    },
+    {
+      "category": "Dependencies",
+      "language": "en",
+      "prompt": "Tasks run in parallel when possible from time 0. Each entry is task:duration:prerequisites. A task needs ALL prerequisites finished. Earliest finish time of F?\nA:4:- B:6:- C:4:A D:7:AB E:7:C F:2:DE\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "17"
+    },
+    {
+      "category": "Dependencies",
+      "language": "th",
+      "prompt": "งานเริ่มได้ตั้งแต่เวลา 0 ทำพร้อมกันได้ แต่ต้องรอทุกงานที่ระบุเสร็จก่อน รูปแบบ งาน:ระยะเวลา:งานที่ต้องรอ งาน F เสร็จเร็วที่สุดเวลาใด\nA:4:- B:6:- C:4:A D:7:AB E:7:C F:2:DE\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "17"
+    },
+    {
+      "category": "Windows",
+      "language": "en",
+      "prompt": "Take all consecutive length-3 windows, stride 1. Count those with mean strictly greater than 9. Return JSON with keys count and maxSum (largest sum among ALL windows).\n[13, 9, 2, 19, 6, 11, 5]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":2,\"maxSum\":36}}"
+    },
+    {
+      "category": "Windows",
+      "language": "th",
+      "prompt": "เลื่อนหน้าต่างขนาด 3 ทีละหนึ่งช่อง นับหน้าต่างที่ค่าเฉลี่ยมากกว่า 9 อย่างเคร่งครัด ตอบ JSON คีย์ count และ maxSum (ผลรวมสูงสุดจากทุกหน้าต่าง)\n[13, 9, 2, 19, 6, 11, 5]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":2,\"maxSum\":36}}"
+    },
+    {
+      "category": "Entailment",
+      "language": "en",
+      "prompt": "Use only forward chaining. ! is negation, & means AND. Is D proved? YES if proved, NO if its negation is proved, UNKNOWN otherwise.\nA -> B, B & C -> D, A, C\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "YES"
+    },
+    {
+      "category": "Entailment",
+      "language": "th",
+      "prompt": "อนุมานตามลูกศรไปข้างหน้าเท่านั้น ! คือปฏิเสธ & คือและ ถ้าพิสูจน์ D ได้ตอบ YES ถ้าพิสูจน์คำปฏิเสธได้ตอบ NO นอกนั้นตอบ UNKNOWN\nA -> B, B & C -> D, A, C\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "YES"
+    },
+    {
+      "category": "Counting",
+      "language": "en",
+      "prompt": "Start on step 0. Move up 1 or 2 each time. Never land on a forbidden step. How many distinct sequences reach exactly step 26? Forbidden steps:\n[6, 11, 19]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "4056"
+    },
+    {
+      "category": "Counting",
+      "language": "th",
+      "prompt": "เริ่มที่ขั้น 0 ขึ้นครั้งละ 1 หรือ 2 ขั้น ห้ามเหยียบขั้นต้องห้าม มีลำดับการก้าวต่างกันกี่แบบที่จบตรงขั้น 26 ขั้นต้องห้ามคือ\n[6, 11, 19]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "4056"
+    },
+    {
+      "category": "Routing",
+      "language": "en",
+      "prompt": "Directed graph. AB:4 would mean A to B costs 4. What is the minimum total cost from A to F?\nAB:7 AC:5 AD:12 CB:4 BD:3 BE:4 CD:3 DE:1 DF:7 EF:6\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Routing",
+      "language": "th",
+      "prompt": "กราฟมีทิศทาง เช่น AB:4 หมายถึง A ไป B มีค่าใช้จ่าย 4 จาก A ไป F มีค่าใช้จ่ายรวมน้อยที่สุดเท่าไร\nAB:7 AC:5 AD:12 CB:4 BD:3 BE:4 CD:3 DE:1 DF:7 EF:6\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Scheduling",
+      "language": "en",
+      "prompt": "Jobs are (start,end,reward). One worker. End and start can coincide. What is the maximum reward from non-overlapping whole jobs?\n[(0, 4, 11), (1, 3, 6), (3, 6, 10), (4, 8, 13), (6, 9, 9), (8, 10, 8), (9, 11, 6)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "32"
+    },
+    {
+      "category": "Scheduling",
+      "language": "th",
+      "prompt": "งานแต่ละชิ้นระบุ (เริ่ม,จบ,รางวัล) คนเดียวรับงานเต็มชิ้นที่เวลาไม่ทับกันได้ เวลาเริ่มตรงเวลาจบอีกงานได้ รางวัลรวมสูงสุดเท่าไร\n[(0, 4, 11), (1, 3, 6), (3, 6, 10), (4, 8, 13), (6, 9, 9), (8, 10, 8), (9, 11, 6)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "32"
+    },
+    {
+      "category": "Packing",
+      "language": "en",
+      "prompt": "Choose exactly three distinct items (weight,value). Total weight must not exceed 16. Find the maximum total value.\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "34"
+    },
+    {
+      "category": "Packing",
+      "language": "th",
+      "prompt": "เลือกของต่างกัน 3 ชิ้นพอดี แต่ละคู่คือ (น้ำหนัก,มูลค่า) น้ำหนักรวมไม่เกิน 16 มูลค่ารวมสูงสุดเท่าไร\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "34"
+    },
+    {
+      "category": "Python",
+      "language": "en",
+      "prompt": "Trace Python 3.12 without executing. What integer is printed?\ndef f(x, a=[]):\n    a.append(x)\n    return sum(a)\nprint(f(2)+f(3)+f(1,[])+f(4))\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "17"
+    },
+    {
+      "category": "Python",
+      "language": "th",
+      "prompt": "ไล่โค้ด Python 3.12 โดยไม่รัน พิมพ์จำนวนเต็มใดออกมา\ndef f(x, a=[]):\n    a.append(x)\n    return sum(a)\nprint(f(2)+f(3)+f(1,[])+f(4))\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "17"
+    },
+    {
+      "category": "Overlap",
+      "language": "en",
+      "prompt": "Each session covers [start,end) in minutes. For how many minutes in total are at least two sessions active? Count each minute once.\n[(1, 7), (6, 13), (6, 9), (8, 14), (12, 17), (14, 21)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "11"
+    },
+    {
+      "category": "Overlap",
+      "language": "th",
+      "prompt": "แต่ละช่วงเริ่มที่นาทีแรกและไม่รวมนาทีจบ รวมแล้วมีกี่นาทีที่มีอย่างน้อยสองช่วงทำงานพร้อมกัน นับแต่ละนาทีครั้งเดียว\n[(1, 7), (6, 13), (6, 9), (8, 14), (12, 17), (14, 21)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "11"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "en",
+      "prompt": "Records are (id,version,balance), out of order. Keep only the highest version per id, including zero. Return a JSON object with keys sum (total balance) and positive (number of ids with balance > 0).\n[[\"A\", 1, 10], [\"B\", 3, 10], [\"A\", 4, 11], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 0], [\"C\", 5, 0], [\"A\", 2, 14]]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":21,\"positive\":2}}"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "th",
+      "prompt": "ข้อมูล (รหัส,เวอร์ชัน,ยอด) ไม่เรียงลำดับ เก็บเฉพาะเวอร์ชันสูงสุดต่อรหัสแม้ยอดเป็นศูนย์ ตอบ JSON มีคีย์ sum (ยอดรวม) กับ positive (จำนวนรหัสที่ยอดมากกว่าศูนย์)\n[[\"A\", 1, 10], [\"B\", 3, 10], [\"A\", 4, 11], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 0], [\"C\", 5, 0], [\"A\", 2, 14]]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":21,\"positive\":2}}"
+    },
+    {
+      "category": "Dependencies",
+      "language": "en",
+      "prompt": "Tasks run in parallel when possible from time 0. Each entry is task:duration:prerequisites. A task needs ALL prerequisites finished. Earliest finish time of F?\nA:5:- B:6:- C:4:A D:9:AB E:7:C F:2:DE\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "18"
+    },
+    {
+      "category": "Dependencies",
+      "language": "th",
+      "prompt": "งานเริ่มได้ตั้งแต่เวลา 0 ทำพร้อมกันได้ แต่ต้องรอทุกงานที่ระบุเสร็จก่อน รูปแบบ งาน:ระยะเวลา:งานที่ต้องรอ งาน F เสร็จเร็วที่สุดเวลาใด\nA:5:- B:6:- C:4:A D:9:AB E:7:C F:2:DE\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "18"
+    },
+    {
+      "category": "Windows",
+      "language": "en",
+      "prompt": "Take all consecutive length-3 windows, stride 1. Count those with mean strictly greater than 10. Return JSON with keys count and maxSum (largest sum among ALL windows).\n[13, 10, 2, 19, 5, 11, 6]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":2,\"maxSum\":35}}"
+    },
+    {
+      "category": "Windows",
+      "language": "th",
+      "prompt": "เลื่อนหน้าต่างขนาด 3 ทีละหนึ่งช่อง นับหน้าต่างที่ค่าเฉลี่ยมากกว่า 10 อย่างเคร่งครัด ตอบ JSON คีย์ count และ maxSum (ผลรวมสูงสุดจากทุกหน้าต่าง)\n[13, 10, 2, 19, 5, 11, 6]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":2,\"maxSum\":35}}"
+    },
+    {
+      "category": "Entailment",
+      "language": "en",
+      "prompt": "Use only forward chaining. ! is negation, & means AND. Is C proved? YES if proved, NO if its negation is proved, UNKNOWN otherwise.\nB -> !C, D -> B, A -> D, A\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "NO"
+    },
+    {
+      "category": "Entailment",
+      "language": "th",
+      "prompt": "อนุมานตามลูกศรไปข้างหน้าเท่านั้น ! คือปฏิเสธ & คือและ ถ้าพิสูจน์ C ได้ตอบ YES ถ้าพิสูจน์คำปฏิเสธได้ตอบ NO นอกนั้นตอบ UNKNOWN\nB -> !C, D -> B, A -> D, A\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "NO"
+    },
+    {
+      "category": "Counting",
+      "language": "en",
+      "prompt": "Start on step 0. Move up 1 or 2 each time. Never land on a forbidden step. How many distinct sequences reach exactly step 29? Forbidden steps:\n[7, 11, 20]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "18564"
+    },
+    {
+      "category": "Counting",
+      "language": "th",
+      "prompt": "เริ่มที่ขั้น 0 ขึ้นครั้งละ 1 หรือ 2 ขั้น ห้ามเหยียบขั้นต้องห้าม มีลำดับการก้าวต่างกันกี่แบบที่จบตรงขั้น 29 ขั้นต้องห้ามคือ\n[7, 11, 20]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "18564"
+    },
+    {
+      "category": "Routing",
+      "language": "en",
+      "prompt": "Directed graph. AB:4 would mean A to B costs 4. What is the minimum total cost from A to F?\nAB:8 AC:6 AD:13 CB:5 BD:3 BE:4 CD:2 DE:1 DF:7 EF:7\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Routing",
+      "language": "th",
+      "prompt": "กราฟมีทิศทาง เช่น AB:4 หมายถึง A ไป B มีค่าใช้จ่าย 4 จาก A ไป F มีค่าใช้จ่ายรวมน้อยที่สุดเท่าไร\nAB:8 AC:6 AD:13 CB:5 BD:3 BE:4 CD:2 DE:1 DF:7 EF:7\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "15"
+    },
+    {
+      "category": "Scheduling",
+      "language": "en",
+      "prompt": "Jobs are (start,end,reward). One worker. End and start can coincide. What is the maximum reward from non-overlapping whole jobs?\n[(0, 4, 12), (1, 3, 6), (3, 6, 11), (4, 8, 13), (6, 9, 9), (8, 10, 9), (9, 11, 6)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "34"
+    },
+    {
+      "category": "Scheduling",
+      "language": "th",
+      "prompt": "งานแต่ละชิ้นระบุ (เริ่ม,จบ,รางวัล) คนเดียวรับงานเต็มชิ้นที่เวลาไม่ทับกันได้ เวลาเริ่มตรงเวลาจบอีกงานได้ รางวัลรวมสูงสุดเท่าไร\n[(0, 4, 12), (1, 3, 6), (3, 6, 11), (4, 8, 13), (6, 9, 9), (8, 10, 9), (9, 11, 6)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "34"
+    },
+    {
+      "category": "Packing",
+      "language": "en",
+      "prompt": "Choose exactly three distinct items (weight,value). Total weight must not exceed 17. Find the maximum total value.\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "35"
+    },
+    {
+      "category": "Packing",
+      "language": "th",
+      "prompt": "เลือกของต่างกัน 3 ชิ้นพอดี แต่ละคู่คือ (น้ำหนัก,มูลค่า) น้ำหนักรวมไม่เกิน 17 มูลค่ารวมสูงสุดเท่าไร\n[(3, 6), (5, 10), (4, 9), (2, 3), (7, 15), (6, 11)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "35"
+    },
+    {
+      "category": "Python",
+      "language": "en",
+      "prompt": "Trace Python 3.12 without executing. What integer is printed?\nit = iter(range(1,9))\nprint(sum(a*b for a,b in zip(it,it)))\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "100"
+    },
+    {
+      "category": "Python",
+      "language": "th",
+      "prompt": "ไล่โค้ด Python 3.12 โดยไม่รัน พิมพ์จำนวนเต็มใดออกมา\nit = iter(range(1,9))\nprint(sum(a*b for a,b in zip(it,it)))\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "100"
+    },
+    {
+      "category": "Overlap",
+      "language": "en",
+      "prompt": "Each session covers [start,end) in minutes. For how many minutes in total are at least two sessions active? Count each minute once.\n[(1, 7), (7, 14), (6, 9), (8, 14), (12, 18), (14, 21)]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "12"
+    },
+    {
+      "category": "Overlap",
+      "language": "th",
+      "prompt": "แต่ละช่วงเริ่มที่นาทีแรกและไม่รวมนาทีจบ รวมแล้วมีกี่นาทีที่มีอย่างน้อยสองช่วงทำงานพร้อมกัน นับแต่ละนาทีครั้งเดียว\n[(1, 7), (7, 14), (6, 9), (8, 14), (12, 18), (14, 21)]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "12"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "en",
+      "prompt": "Records are (id,version,balance), out of order. Keep only the highest version per id, including zero. Return a JSON object with keys sum (total balance) and positive (number of ids with balance > 0).\n[[\"A\", 1, 10], [\"B\", 3, 11], [\"A\", 4, 12], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 7], [\"C\", 5, 0], [\"A\", 2, 14]]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":30,\"positive\":3}}"
+    },
+    {
+      "category": "Reconciliation",
+      "language": "th",
+      "prompt": "ข้อมูล (รหัส,เวอร์ชัน,ยอด) ไม่เรียงลำดับ เก็บเฉพาะเวอร์ชันสูงสุดต่อรหัสแม้ยอดเป็นศูนย์ ตอบ JSON มีคีย์ sum (ยอดรวม) กับ positive (จำนวนรหัสที่ยอดมากกว่าศูนย์)\n[[\"A\", 1, 10], [\"B\", 3, 11], [\"A\", 4, 12], [\"C\", 1, 20], [\"B\", 2, 15], [\"D\", 1, 7], [\"C\", 5, 0], [\"A\", 2, 14]]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"sum\":30,\"positive\":3}}"
+    },
+    {
+      "category": "Dependencies",
+      "language": "en",
+      "prompt": "Tasks run in parallel when possible from time 0. Each entry is task:duration:prerequisites. A task needs ALL prerequisites finished. Earliest finish time of F?\nA:6:- B:6:- C:4:A D:11:AB E:7:C F:2:DE\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "19"
+    },
+    {
+      "category": "Dependencies",
+      "language": "th",
+      "prompt": "งานเริ่มได้ตั้งแต่เวลา 0 ทำพร้อมกันได้ แต่ต้องรอทุกงานที่ระบุเสร็จก่อน รูปแบบ งาน:ระยะเวลา:งานที่ต้องรอ งาน F เสร็จเร็วที่สุดเวลาใด\nA:6:- B:6:- C:4:A D:11:AB E:7:C F:2:DE\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "19"
+    },
+    {
+      "category": "Windows",
+      "language": "en",
+      "prompt": "Take all consecutive length-3 windows, stride 1. Count those with mean strictly greater than 11. Return JSON with keys count and maxSum (largest sum among ALL windows).\n[13, 11, 2, 19, 4, 11, 7]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":1,\"maxSum\":34}}"
+    },
+    {
+      "category": "Windows",
+      "language": "th",
+      "prompt": "เลื่อนหน้าต่างขนาด 3 ทีละหนึ่งช่อง นับหน้าต่างที่ค่าเฉลี่ยมากกว่า 11 อย่างเคร่งครัด ตอบ JSON คีย์ count และ maxSum (ผลรวมสูงสุดจากทุกหน้าต่าง)\n[13, 11, 2, 19, 4, 11, 7]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "schema",
+      "expected": "{\"const\":{\"count\":1,\"maxSum\":34}}"
+    },
+    {
+      "category": "Entailment",
+      "language": "en",
+      "prompt": "Use only forward chaining. ! is negation, & means AND. Is D proved? YES if proved, NO if its negation is proved, UNKNOWN otherwise.\nA & B -> C, C -> D, A, E -> B\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Entailment",
+      "language": "th",
+      "prompt": "อนุมานตามลูกศรไปข้างหน้าเท่านั้น ! คือปฏิเสธ & คือและ ถ้าพิสูจน์ D ได้ตอบ YES ถ้าพิสูจน์คำปฏิเสธได้ตอบ NO นอกนั้นตอบ UNKNOWN\nA & B -> C, C -> D, A, E -> B\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "UNKNOWN"
+    },
+    {
+      "category": "Counting",
+      "language": "en",
+      "prompt": "Start on step 0. Move up 1 or 2 each time. Never land on a forbidden step. How many distinct sequences reach exactly step 32? Forbidden steps:\n[8, 11, 21]\nReturn only the final answer, no explanation or formatting.",
+      "metric": "exact",
+      "expected": "63546"
+    },
+    {
+      "category": "Counting",
+      "language": "th",
+      "prompt": "เริ่มที่ขั้น 0 ขึ้นครั้งละ 1 หรือ 2 ขั้น ห้ามเหยียบขั้นต้องห้าม มีลำดับการก้าวต่างกันกี่แบบที่จบตรงขั้น 32 ขั้นต้องห้ามคือ\n[8, 11, 21]\nตอบเฉพาะคำตอบสุดท้าย ไม่ต้องอธิบายหรือจัดรูปแบบ ใช้เลขอารบิกถ้ามีตัวเลข",
+      "metric": "exact",
+      "expected": "63546"
+    }
+  ]
+}

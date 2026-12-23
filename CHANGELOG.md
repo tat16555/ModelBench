@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+Add Hard 100, four local model runs, paired language scoring, per-answer evidence and offline verification. Keep previous datasets and historical scores intact.
+
 ## 0.2.0
 
 Ship a second, 100-case bilingual dataset with optional category and language fields. Preserve original revisions, show per-category pass counts and include metadata in CSV. Add a local Qwen3.5 CPU experiment, reproducible report and grading replay tests.

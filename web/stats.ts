@@ -51,3 +51,23 @@ export function summarize(rows: Result[]) {
     cost: sum("estimated_usd"),
   };
 }
+
+export function pairedScores(rows: Result[], count: number) {
+  const byCase = new Map(rows.map((r) => [r.case, r.passed]));
+  if (!count || count % 2 || rows.length !== count || byCase.size !== count)
+    return null;
+  let en = 0,
+    th = 0,
+    both = 0,
+    neither = 0;
+  for (let i = 0; i < count; i += 2) {
+    const a = byCase.get(i),
+      b = byCase.get(i + 1);
+    if (a == null || b == null) return null;
+    en += Number(a);
+    th += Number(b);
+    both += Number(a && b);
+    neither += Number(!a && !b);
+  }
+  return [en, th, both, neither];
+}

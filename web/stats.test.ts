@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { summarize } from "./stats";
+import { summarize, pairedScores } from "./stats";
 it("separates transport and grading", () => {
   expect(
     summarize([
@@ -47,3 +47,12 @@ it("reports a grader problem without penalizing transport", () =>
   expect(
     summarize([{ ...row, passed: null, evaluation_error: "Error" }]),
   ).toMatchObject({ success: 100, score: null }));
+
+it("pairs by case index even when rows finish out of order", () => {
+  const results = [true, true, false, true, false, false]
+    .map((passed, i) => ({ ...row, case: i, passed }))
+    .reverse();
+  expect(pairedScores(results, 6)).toEqual([1, 2, 1, 1]);
+  expect(pairedScores(results.slice(1), 6)).toBeNull();
+  expect(pairedScores([row, row], 2)).toBeNull();
+});

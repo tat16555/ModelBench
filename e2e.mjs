@@ -112,6 +112,17 @@ try {
     await page.locator("table").nth(1).locator("tbody tr").count(),
     7,
   );
+  const hard = await page
+    .locator("option")
+    .filter({ hasText: "Hard 100" })
+    .getAttribute("value");
+  await page.locator("aside select").first().selectOption(hard);
+  await click("Run benchmark");
+  await page.getByText("Paired language results").waitFor();
+  assert.equal(
+    await page.locator("table").nth(2).locator("tbody tr").count(),
+    10,
+  );
   console.log("Browser workflow passed");
 } finally {
   await browser?.close();

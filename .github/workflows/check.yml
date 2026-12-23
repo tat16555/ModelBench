@@ -14,7 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: pip install -r requirements.txt
-      - run: ruff check bench tests migrations local_benchmark.py
+      - run: ruff check bench tests migrations local_benchmark.py hard_suite.py hard_benchmark.py hard_report.py
       - run: python -m pytest -q
       - run: npm ci
       - run: npm test

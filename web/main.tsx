@@ -11,7 +11,7 @@ import {
   Tooltip,
   Cell,
 } from "recharts";
-import { Result, summarize } from "./stats";
+import { Result, summarize, pairedScores } from "./stats";
 import "./style.css";
 type Dataset = { name: string; count: number; revision: string };
 type Model = {
@@ -137,6 +137,17 @@ function App() {
   const categories = Array.from(
     new Set(run?.dataset.cases.map((c) => c.category).filter(Boolean)),
   );
+  const paired =
+    run?.status === "completed" &&
+    run.dataset.cases.length > 0 &&
+    run.dataset.cases.length % 2 === 0 &&
+    run.dataset.cases.every(
+      (c, i, list) =>
+        c.language === (i % 2 ? "th" : "en") &&
+        c.expected === list[i ^ 1].expected &&
+        c.metric === list[i ^ 1].metric &&
+        c.category === list[i ^ 1].category,
+    );
   const running = run?.status === "running";
   return (
     <>
@@ -409,7 +420,16 @@ function App() {
                             vertical={false}
                             strokeDasharray="4 4"
                           />
-                          <XAxis dataKey="name" fontSize={12} />
+                          <XAxis
+                            dataKey="name"
+                            fontSize={12}
+                            interval={0}
+                            tickFormatter={(value: string) =>
+                              stats.length > 2
+                                ? value.split("-")[0].slice(0, 13)
+                                : value
+                            }
+                          />
                           <YAxis
                             width={40}
                             domain={[0, k === "score" ? 100 : "auto"]}
@@ -487,6 +507,44 @@ function App() {
                   </p>
                 </section>
                 <section>
+                  {paired && (
+                    <>
+                      <h2>Paired language results</h2>
+                      <table className="mb-4">
+                        <thead>
+                          <tr>
+                            <th>Model</th>
+                            <th>English</th>
+                            <th>Thai</th>
+                            <th>Both correct</th>
+                            <th>Neither correct</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {stats.map((s, i) => {
+                            const values = pairedScores(
+                              run.results.filter((r) => r.model === i),
+                              run.dataset.cases.length,
+                            );
+                            return (
+                              <tr key={s.name}>
+                                <td>{s.name}</td>
+                                {values ? (
+                                  values.map((v, j) => (
+                                    <td key={j}>
+                                      {v} / {run.dataset.cases.length / 2}
+                                    </td>
+                                  ))
+                                ) : (
+                                  <td colSpan={4}>Incomplete grading</td>
+                                )}
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </>
+                  )}
                   {categories.length > 0 && (
                     <>
                       <h2>Passes by category</h2>
