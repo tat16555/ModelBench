@@ -1,6 +1,6 @@
 # ModelBench
 
-**[v0.1.0](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
+**[v0.1.1](CHANGELOG.md)** · [Version history](https://github.com/tat16555/ModelBench/tags)
 
 A local bilingual LLM evaluation workbench. Compare multiple model configurations against a single immutable dataset, inspect individual answers and export results. The default comparison runs offline after setup.
 
@@ -77,7 +77,7 @@ See the [interactive API contract](http://127.0.0.1:8000/docs) while running. Us
 
 ### Measurement boundaries
 
-Pass, success and error percentages use recorded rows per model. Errors count as failed cases. A valid response can fail grading. Partial runs exclude unfinished work. Mean latency includes attempts, backoff and grading after semaphore acquisition. TTFT approximates time to first nonempty content chunk on the successful streaming attempt. Token counts come only from provider usage. Estimated USD equals the sum of input and output tokens multiplied by their respective user-entered per-million rates, divided by one million. Missing usage or prices stay unavailable. Summaries hide incomplete totals. Failed attempts and hidden provider charges are excluded.
+Pass, success and error percentages use recorded rows per model. Errors count as failed cases. A valid response can fail grading. Partial runs exclude unfinished work. The provider mean, P50, P95 and P99 use only the final successful request per row, including response parsing. Percentiles use nearest rank, so P99 is the maximum for fewer than 100 samples. Timed shows the sample count. Legacy rows have no provider timing. Total latency (latency_ms) includes failed attempts, backoff and grading after semaphore acquisition. attempts_ms lists individual request times. A grading exception preserves the provider success and suppresses the affected pass rate. External providers must return nonblank text. The synthetic extract mock deliberately emits an empty answer for missing delimiters. TTFT approximates time to first nonempty content chunk on the successful streaming attempt. Token counts come only from provider usage. Estimated USD equals the sum of input and output tokens multiplied by their respective user-entered per-million rates, divided by one million. Missing usage or prices stay unavailable. Summaries hide incomplete totals. Failed attempts and hidden provider charges are excluded.
 
 ![Expanded case and provider payload](output/playwright/case.png)
 
@@ -95,7 +95,7 @@ docker compose config -q
 
 The browser script uses installed Edge by default, or Chrome with CHANNEL=chrome. It starts a temporary server on port 8793, leaves an ignored e2e database and refreshes the screenshots.
 
-Local Windows verification with Python 3.12 and Node 23.3.0 passed 6 pytest cases, 2 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The Docker daemon was unavailable, so image build and container startup remain unverified. GitHub Actions and live inference were not run.
+Local Windows verification with Python 3.12 and Node 23.3.0 passed 15 pytest cases, 5 Vitest tests, Ruff, migration, TypeScript build and one Edge workflow covering comparison, drill-down, both downloads, cancellation, Thai CSV import, refresh and history. Streaming, timeout and retry tests used HTTPX fixtures. Starlette emitted a TestClient deprecation warning. Compose configuration validated. The v0.1.0 GitHub Actions build validated the Docker image build. Container startup and live inference remain unverified.
 
 | Local mock | Recorded | Passed | Request errors |
 |---|---:|---:|---:|

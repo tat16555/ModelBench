@@ -390,7 +390,9 @@ function App() {
                   {(["score", "ms"] as const).map((k) => (
                     <section key={k}>
                       <h2>
-                        {k === "score" ? "Pass rate (%)" : "Mean latency (ms)"}
+                        {k === "score"
+                          ? "Pass rate (%)"
+                          : "Mean provider latency (ms)"}
                       </h2>
                       <ResponsiveContainer width="100%" height={180}>
                         <BarChart data={stats}>
@@ -421,6 +423,20 @@ function App() {
                 </div>
                 <section>
                   <h2>Model comparison</h2>
+                  {(!run.results.length ||
+                    run.status !== "completed" ||
+                    run.results.length !==
+                      run.dataset.cases.length * stats.length) && (
+                    <p role="status" className="mb-3 text-amber-800">
+                      Partial results — coverage may differ by model. Do not
+                      compare these scores as a complete run.
+                    </p>
+                  )}
+                  {run.results.some((r) => r.evaluation_error) && (
+                    <p role="alert">
+                      Grading failed. Affected pass rates are unavailable.
+                    </p>
+                  )}
                   <table>
                     <thead>
                       <tr>
@@ -429,7 +445,12 @@ function App() {
                           "Pass %",
                           "Success %",
                           "Error %",
+                          "Timed",
                           "Avg ms",
+                          "P50",
+                          "P95",
+                          "P99",
+                          "Total avg ms",
                           "TTFT ms",
                           "In",
                           "Out",
@@ -450,7 +471,9 @@ function App() {
                     </tbody>
                   </table>
                   <p className="text-xs text-slate-500 mt-3">
-                    — Unavailable or incomplete data. Mock timing includes
+                    — Unavailable or incomplete. Avg and percentiles use
+                    successful provider attempts only (ms). Total includes
+                    failures, retries and grading. Mock timing includes
                     simulated delay.
                   </p>
                 </section>
@@ -470,7 +493,9 @@ function App() {
                           <div key={r.model}>
                             <b>
                               {stats[r.model].name} ·{" "}
-                              {r.error || (r.passed ? "Pass" : "Fail")}
+                              {r.error ||
+                                (r.evaluation_error ? "Grading error" : null) ||
+                                (r.passed ? "Pass" : "Fail")}
                             </b>
                             <pre>{JSON.stringify(r, null, 2)}</pre>
                           </div>

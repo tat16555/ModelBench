@@ -38,6 +38,11 @@ try {
   };
   await click("Run benchmark");
   await page.getByText(/completed · 60/).waitFor();
+  await page.getByText("P99", { exact: true }).waitFor();
+  assert.equal(
+    await page.locator("tbody tr").first().locator("td").nth(4).innerText(),
+    "30",
+  );
   await shot("dashboard");
   await page
     .locator("section")
@@ -58,7 +63,14 @@ try {
     if (format === "JSON") {
       const data = JSON.parse(content);
       assert.equal(data.results.length, 60);
-      assert(data.results.every((r) => r.error === null));
+      assert(
+        data.results.every(
+          (r) =>
+            r.error === null &&
+            r.provider_ms > 0 &&
+            r.latency_ms >= r.provider_ms,
+        ),
+      );
       console.log(
         "Pass counts",
         [0, 1].map(
@@ -71,6 +83,7 @@ try {
   await click("Run benchmark");
   await click("Cancel");
   await page.getByText(/cancelled ·/).waitFor();
+  await page.getByText(/Partial results/).waitFor();
   await click("Import JSON / CSV");
   await page
     .getByLabel("Cases")

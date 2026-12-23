@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+Reject malformed provider output, separate grading failures and expose attempt, evaluation and total times. Add nearest-rank percentiles, partial-run warnings and CSV status.
+
 ## 0.1.0
 
 Initial public MVP with bilingual datasets, multi-model execution, deterministic grading, run history and CSV/JSON export. The browser workflow uses local mocks. Live inference remains unverified.

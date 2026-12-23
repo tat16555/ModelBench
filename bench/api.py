@@ -34,7 +34,7 @@ async def lifespan(app: FastAPI):
     await asyncio.gather(*tasks, return_exceptions=True)
 
 
-app = FastAPI(title="ModelBench", lifespan=lifespan)
+app = FastAPI(title="ModelBench", version="0.1.1", lifespan=lifespan)
 
 
 @app.get("/api/datasets")
@@ -158,6 +158,10 @@ def export(key: str, kind: str) -> Response:
         "passed",
         "error",
         "latency_ms",
+        "provider_ms",
+        "attempts_ms",
+        "evaluation_ms",
+        "evaluation_error",
         "attempts",
         "input_tokens",
         "output_tokens",
@@ -167,13 +171,22 @@ def export(key: str, kind: str) -> Response:
         "raw",
     ]
     writer.writerow(
-        ["revision", "model_config", "prompt", "metric", "expected", *fields]
+        [
+            "revision",
+            "model_config",
+            "run_status",
+            "prompt",
+            "metric",
+            "expected",
+            *fields,
+        ]
     )
     for row in data["results"]:
         case = data["dataset"].cases[row["case"]]
         values = [
             data["config"]["revision"],
             data["config"]["models"][row["model"]],
+            data["status"],
             case.prompt,
             case.metric,
             case.expected,

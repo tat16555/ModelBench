@@ -9,3 +9,41 @@ it("separates transport and grading", () => {
 });
 it("does not invent empty scores", () =>
   expect(summarize([]).score).toBeNull());
+
+const row = {
+  case: 1,
+  model: 0,
+  error: null,
+  passed: true,
+  latency_ms: 200,
+  provider_ms: 3,
+};
+it("uses nearest ranks on successful attempts, retaining all total times", () => {
+  const rows = Array.from({ length: 100 }, (_, i) => ({
+    ...row,
+    provider_ms: i + 1,
+  }));
+  expect(
+    summarize([
+      ...rows,
+      { ...row, passed: false, error: "TimeoutError", provider_ms: null },
+    ]),
+  ).toMatchObject({
+    samples: 100,
+    ms: 50.5,
+    p50: 50,
+    p95: 95,
+    p99: 99,
+    total: 200,
+  });
+});
+it("keeps old latency separate", () =>
+  expect(summarize([{ ...row, provider_ms: undefined }])).toMatchObject({
+    ms: null,
+    p99: null,
+    total: 200,
+  }));
+it("reports a grader problem without penalizing transport", () =>
+  expect(
+    summarize([{ ...row, passed: null, evaluation_error: "Error" }]),
+  ).toMatchObject({ success: 100, score: null }));

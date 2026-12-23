@@ -44,8 +44,8 @@ class Model(Record):
     model: str = Field(min_length=1, max_length=120)
     temperature: float = Field(default=0, ge=0, le=2)
     stream: bool = False
-    input_usd_per_million: float | None = Field(default=None, ge=0)
-    output_usd_per_million: float | None = Field(default=None, ge=0)
+    input_usd_per_million: float | None = Field(default=None, ge=0, le=1e12)
+    output_usd_per_million: float | None = Field(default=None, ge=0, le=1e12)
 
 
 class Job(Record):
@@ -59,6 +59,10 @@ class Job(Record):
 class Answer(BaseModel):
     text: str
     raw: list[dict]
-    input_tokens: int | None = Field(default=None, ge=0)
-    output_tokens: int | None = Field(default=None, ge=0)
+    input_tokens: int | None = Field(
+        default=None, ge=0, strict=True, le=9007199254740991
+    )
+    output_tokens: int | None = Field(
+        default=None, ge=0, strict=True, le=9007199254740991
+    )
     ttft_ms: float | None = None

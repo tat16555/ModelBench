@@ -6,6 +6,11 @@ import time
 import httpx
 
 from .domain import Answer, Model
+from .evaluation import reject
+
+
+class InvalidProviderResponse(ValueError):
+    """A text completion was missing, malformed or truncated."""
 
 
 def endpoint(provider: str) -> str:
@@ -51,7 +56,7 @@ async def generate(
 
         async def frames():
             if not m.stream:
-                yield json.loads(await response.aread())
+                yield json.loads(await response.aread(), parse_constant=reject)
                 return
             async for line in response.aiter_lines():
                 if not ollama:
@@ -61,26 +66,42 @@ async def generate(
                     if line == "[DONE]":
                         break
                 if line:
-                    yield json.loads(line)
+                    yield json.loads(line, parse_constant=reject)
 
         async for item in frames():
+            if not isinstance(item, dict) or "error" in item:
+                raise InvalidProviderResponse
             raw.append(item)
             if ollama:
                 done = item.get("done", False)
+                if type(done) is not bool or (not m.stream and not done):
+                    raise InvalidProviderResponse
                 part = item["message"]["content"]
                 usage = item
             else:
-                usage = item.get("usage") or usage
+                if item.get("usage") is not None:
+                    usage = item["usage"]
+                    if not isinstance(usage, dict):
+                        raise InvalidProviderResponse
+                if not isinstance(item.get("choices"), list):
+                    raise InvalidProviderResponse
                 if not item["choices"]:
-                    continue
+                    if m.stream and usage:
+                        continue
+                    raise InvalidProviderResponse
                 choice = item["choices"][0]
                 done = done or choice.get("finish_reason") is not None
-                part = choice["delta" if m.stream else "message"].get("content") or ""
+                message = choice["delta" if m.stream else "message"]
+                part = message.get("content") if m.stream else message["content"]
+                if m.stream and part is None:
+                    part = ""
+            if not isinstance(part, str):
+                raise InvalidProviderResponse
             if part and m.stream and first is None:
                 first = (time.perf_counter() - start) * 1000
             pieces.append(part)
-    if not pieces or (m.stream and not done):
-        raise ValueError("Incomplete response")
+    if not "".join(pieces).strip() or (m.stream and not done):
+        raise InvalidProviderResponse
     return Answer(
         text="".join(pieces),
         raw=raw,
